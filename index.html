@@ -91,10 +91,7 @@
         .nav-social a { width: 38px; height: 38px; border-radius: 50%; background: var(--surface); border: 1px solid rgba(255,255,255,0.1); display: grid; place-items: center; color: #fff; font-size: 1rem; transition: 0.3s; text-decoration: none; }
         .nav-social a:hover { background: var(--gold); color: #000; box-shadow: var(--glow-gold); transform: translateY(-3px); border-color: var(--gold); }
         
-        @media (max-width: 768px) {
-            .brand-wrapper { flex-direction: column !important; gap: 10px !important; }
-            .nav-social { margin-left: 0; }
-        }
+
 
         nav {
             position: fixed; top: 0; width: 100%; z-index: 100; display: flex; align-items: center; justify-content: space-between;
@@ -203,6 +200,64 @@
             background-size: 20px 20px; pointer-events: none; z-index: 2; mix-blend-mode: screen; opacity: 0.6;
         }
         .avatar-core img { width: 100%; height: 100%; object-fit: cover; filter: contrast(1.05) saturate(1.05); }
+
+        
+        /* --- Cinematic Slogan Banner --- */
+        .slogan-banner {
+            width: 100%;
+            padding: 20px 5% 80px 5%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+            z-index: 10;
+        }
+        .slogan-box {
+            position: relative;
+            padding: 40px 80px;
+            background: rgba(16, 24, 43, 0.4);
+            border: 1px solid rgba(212, 175, 55, 0.2);
+            border-radius: 20px;
+            backdrop-filter: blur(15px);
+            -webkit-backdrop-filter: blur(15px);
+            box-shadow: 0 20px 50px rgba(0,0,0,0.5), inset 0 0 20px rgba(212, 175, 55, 0.05);
+            text-align: center;
+            overflow: hidden;
+            transform: perspective(1000px) rotateX(0deg);
+            transition: transform 0.5s ease, box-shadow 0.5s ease;
+        }
+        .slogan-box:hover {
+            transform: perspective(1000px) translateY(-10px) rotateX(5deg);
+            box-shadow: 0 30px 60px rgba(0,0,0,0.7), inset 0 0 30px rgba(212, 175, 55, 0.2);
+            border-color: rgba(212, 175, 55, 0.5);
+        }
+        .slogan-box::before {
+            content: ''; position: absolute; top: 0; left: -100%; width: 100%; height: 3px;
+            background: linear-gradient(90deg, transparent, var(--gold));
+            animation: slogan-glow 4s linear infinite;
+        }
+        @keyframes slogan-glow {
+            0% { left: -100%; }
+            50%, 100% { left: 100%; }
+        }
+        .slogan-text {
+            font-family: 'Bebas Neue', sans-serif;
+            font-size: clamp(2.5rem, 6vw, 6rem);
+            color: #fff;
+            letter-spacing: 4px;
+            margin: 0;
+            line-height: 1.1;
+            text-shadow: 0 10px 30px rgba(0,0,0,0.8);
+        }
+        .slogan-text span {
+            color: var(--gold);
+            text-shadow: var(--glow-gold);
+        }
+
+        @media (max-width: 768px) {
+            .slogan-box { padding: 30px 20px; }
+            .slogan-text { font-size: 2.2rem; letter-spacing: 2px; }
+        }
 
         /* --- Global Section Headers --- */
         .section-header { margin-bottom: 80px; position: relative; text-align: center; }
@@ -343,13 +398,16 @@
         /* Comprehensive Mobile Responsiveness for 6.7" Browsers (Max Width ~480px) and Tablets (~768px) */
         @media (max-width: 768px) {
             /* Navbar adjustments */
-            nav { padding: 15px 5%; flex-wrap: wrap; justify-content: center; gap: 15px; }
-            .brand { font-size: 2rem; }
-            .links { gap: 15px; flex-wrap: wrap; justify-content: center; }
-            .links a { font-size: 12px; }
+            nav { padding: 10px 5% !important; flex-direction: column !important; justify-content: center; gap: 10px !important; height: auto; }
+            .brand-wrapper { flex-direction: row !important; gap: 15px !important; flex-wrap: wrap; justify-content: center; }
+            .brand { font-size: 1.5rem !important; }
+            .nav-social { margin-left: 0 !important; gap: 8px !important; }
+            .nav-social a { width: 30px !important; height: 30px !important; font-size: 0.8rem !important; }
+            .links { gap: 12px !important; flex-wrap: wrap; justify-content: center; margin: 0 !important; }
+            .links a { font-size: 11px !important; font-weight: 700; letter-spacing: 1px; }
 
             /* Hero section */
-            .hero { padding-top: 140px; gap: 30px; }
+            .hero { padding-top: 170px !important; gap: 30px; }
             .hero h1 { font-size: 3.5rem !important; margin-bottom: 15px; }
             .typing-container { font-size: 1.2rem !important; margin-bottom: 15px; }
             .hero p { font-size: 1rem; margin-bottom: 25px; }
@@ -476,12 +534,21 @@
 
     
 
+    
+    <!-- Cinematic Banner -->
+    <div class="slogan-banner">
+        <div class="slogan-box tilt-card">
+            <h2 class="slogan-text">WE BUILD TODAY <span>FOR TOMORROW</span></h2>
+        </div>
+    </div>
+
     <!-- Skills -->
+
     
     
     <section id="skills">
         <div class="section-header rev-fade">
-            <span>Arsenal</span>
+            <span>Engineering & BIM Stack</span>
             <h2>Technical Skills</h2>
         </div>
 
@@ -848,7 +915,7 @@
             <a href="mailto:ossama.fahmy.emam@gmail.com"><i class="fas fa-envelope"></i></a>
             <a href="tel:+201016603409"><i class="fas fa-phone"></i></a>
         </div>
-        <p style="color: var(--muted); font-family: &#39;JetBrains Mono&#39;; font-size: 12px; letter-spacing: 2px;">© 2026 OSSAMA FAHMY EMAM. EXECUTIVE PORTFOLIO.</p>
+        <p style="color: var(--muted); font-family: &#39;JetBrains Mono&#39;; font-size: 12px; letter-spacing: 2px;">&copy; 2026 OSSAMA FAHMY EMAM. BIM &amp; DIGITAL DELIVERY.</p>
     </footer>
 
     <script>
