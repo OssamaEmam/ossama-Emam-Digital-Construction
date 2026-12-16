@@ -1,0 +1,239 @@
+{
+  "owner": "Ossama Fahmy Emam",
+  "title": "MEP BIM Coordinator & C# Revit API Developer",
+  "email": "ossama.fahmy.emam@gmail.com",
+  "linkedin": "https://linkedin.com/in/ossama-emam-306a9613b",
+  "github": "",
+  "cv_pdf": "./assets/Ossama-Fahmy-Emam-CV.pdf",
+  "portrait": "./assets/portrait.webp",
+  "og_image": "./assets/og-share-card.png",
+  "note": "18 cards, 20 packages — AMAALA covers Zones 3 & 5, USA commercial work makes twenty.",
+  "projects": [
+    {
+      "id": "amaala",
+      "title": "AMAALA — Zones 3 & 5",
+      "region": "Red Sea · KSA",
+      "category": "giga",
+      "image": "./assets/projects/amaala.jpg",
+      "scope": "HVAC · CHW · Plumbing · Firefighting · LOD 200–500 · ISO 19650",
+      "image_source": "Local asset ./assets/projects/ (programme press imagery supplied with portfolio; verify licence before commercial reuse)",
+      "photo_credit": "Public programme / press imagery — credit to be confirmed at hosting",
+      "architectural_caption": "Landmark exterior reference — public press imagery; MEP BIM models withheld under NDA"
+    },
+    {
+      "id": "qiddiya",
+      "title": "Qiddiya",
+      "region": "Riyadh · KSA",
+      "category": "giga",
+      "image": "./assets/projects/qiddiya.jpg",
+      "scope": "HVAC · CHW · Plumbing · Firefighting · LOD 200–500 · ISO 19650",
+      "image_source": "Local asset ./assets/projects/ (programme press imagery supplied with portfolio; verify licence before commercial reuse)",
+      "photo_credit": "Public programme / press imagery — credit to be confirmed at hosting",
+      "architectural_caption": "Landmark exterior reference — public press imagery; MEP BIM models withheld under NDA"
+    },
+    {
+      "id": "oxagon",
+      "title": "NEOM OXAGON — Phases 1 & 2",
+      "region": "NEOM · KSA",
+      "category": "giga",
+      "image": "./assets/projects/oxagon.jpg",
+      "scope": "HVAC · CHW · Plumbing · Firefighting · LOD 200–500 · ISO 19650",
+      "image_source": "Local asset ./assets/projects/ (programme press imagery supplied with portfolio; verify licence before commercial reuse)",
+      "photo_credit": "Public programme / press imagery — credit to be confirmed at hosting",
+      "architectural_caption": "Landmark exterior reference — public press imagery; MEP BIM models withheld under NDA"
+    },
+    {
+      "id": "king-salman",
+      "title": "King Salman Park",
+      "region": "Riyadh · KSA",
+      "category": "giga",
+      "image": "./assets/projects/king-salman.jpg",
+      "scope": "HVAC · CHW · Plumbing · Firefighting · LOD 200–500 · ISO 19650",
+      "image_source": "Local asset ./assets/projects/ (programme press imagery supplied with portfolio; verify licence before commercial reuse)",
+      "photo_credit": "Public programme / press imagery — credit to be confirmed at hosting",
+      "architectural_caption": "Landmark exterior reference — public press imagery; MEP BIM models withheld under NDA"
+    },
+    {
+      "id": "bugesera",
+      "title": "Bugesera Airport",
+      "region": "Kigali · Rwanda",
+      "category": "industrial",
+      "image": "./assets/projects/bugesera.jpg",
+      "scope": "HVAC · CHW · Plumbing · Firefighting · LOD 200–500 · ISO 19650",
+      "image_source": "Local asset ./assets/projects/ (programme press imagery supplied with portfolio; verify licence before commercial reuse)",
+      "photo_credit": "Public programme / press imagery — credit to be confirmed at hosting",
+      "architectural_caption": "Landmark exterior reference — public press imagery; MEP BIM models withheld under NDA"
+    },
+    {
+      "id": "ruwais",
+      "title": "RUWAIS LNG",
+      "region": "Abu Dhabi · UAE",
+      "category": "industrial",
+      "image": "./assets/projects/ruwais.jpg",
+      "scope": "HVAC · CHW · Plumbing · Firefighting · LOD 200–500 · ISO 19650",
+      "image_source": "Local asset ./assets/projects/ (programme press imagery supplied with portfolio; verify licence before commercial reuse)",
+      "photo_credit": "Public programme / press imagery — credit to be confirmed at hosting",
+      "architectural_caption": "Landmark exterior reference — public press imagery; MEP BIM models withheld under NDA"
+    },
+    {
+      "id": "mafi",
+      "title": "MAFI Factory",
+      "region": "Egypt",
+      "category": "industrial",
+      "image": "./assets/projects/mafi.jpg",
+      "scope": "HVAC · CHW · Plumbing · Firefighting · LOD 200–500 · ISO 19650",
+      "image_source": "Local asset ./assets/projects/ (programme press imagery supplied with portfolio; verify licence before commercial reuse)",
+      "photo_credit": "Public programme / press imagery — credit to be confirmed at hosting",
+      "architectural_caption": "Landmark exterior reference — public press imagery; MEP BIM models withheld under NDA"
+    },
+    {
+      "id": "sami",
+      "title": "SAMI",
+      "region": "Riyadh · KSA",
+      "category": "industrial",
+      "image": "./assets/projects/sami.jpg",
+      "scope": "HVAC · CHW · Plumbing · Firefighting · LOD 200–500 · ISO 19650",
+      "image_source": "Local asset ./assets/projects/ (programme press imagery supplied with portfolio; verify licence before commercial reuse)",
+      "photo_credit": "Public programme / press imagery — credit to be confirmed at hosting",
+      "architectural_caption": "Landmark exterior reference — public press imagery; MEP BIM models withheld under NDA"
+    },
+    {
+      "id": "sal",
+      "title": "SAL Logistics",
+      "region": "Riyadh · Jeddah · Al-Madina",
+      "category": "industrial",
+      "image": "./assets/projects/sal.jpg",
+      "scope": "HVAC · CHW · Plumbing · Firefighting · LOD 200–500 · ISO 19650",
+      "image_source": "Local asset ./assets/projects/ (programme press imagery supplied with portfolio; verify licence before commercial reuse)",
+      "photo_credit": "Public programme / press imagery — credit to be confirmed at hosting",
+      "architectural_caption": "Landmark exterior reference — public press imagery; MEP BIM models withheld under NDA"
+    },
+    {
+      "id": "elaraby",
+      "title": "Al Araby Industrial",
+      "region": "Beni Suef · Egypt",
+      "category": "industrial",
+      "image": "./assets/projects/elaraby.jpg",
+      "scope": "HVAC · CHW · Plumbing · Firefighting · LOD 200–500 · ISO 19650",
+      "image_source": "Local asset ./assets/projects/ (programme press imagery supplied with portfolio; verify licence before commercial reuse)",
+      "photo_credit": "Public programme / press imagery — credit to be confirmed at hosting",
+      "architectural_caption": "Landmark exterior reference — public press imagery; MEP BIM models withheld under NDA"
+    },
+    {
+      "id": "hsr",
+      "title": "High-Speed Rail",
+      "region": "New Capital · Egypt",
+      "category": "industrial",
+      "image": "./assets/projects/hsr.jpg",
+      "scope": "HVAC · CHW · Plumbing · Firefighting · LOD 200–500 · ISO 19650",
+      "image_source": "Local asset ./assets/projects/ (programme press imagery supplied with portfolio; verify licence before commercial reuse)",
+      "photo_credit": "Public programme / press imagery — credit to be confirmed at hosting",
+      "architectural_caption": "Landmark exterior reference — public press imagery; MEP BIM models withheld under NDA"
+    },
+    {
+      "id": "zed",
+      "title": "ZED West",
+      "region": "Sheikh Zayed · Egypt",
+      "category": "commercial",
+      "image": "./assets/projects/zed.jpg",
+      "scope": "HVAC · CHW · Plumbing · Firefighting · LOD 200–500 · ISO 19650",
+      "image_source": "Local asset ./assets/projects/ (programme press imagery supplied with portfolio; verify licence before commercial reuse)",
+      "photo_credit": "Public programme / press imagery — credit to be confirmed at hosting",
+      "architectural_caption": "Landmark exterior reference — public press imagery; MEP BIM models withheld under NDA"
+    },
+    {
+      "id": "nbe",
+      "title": "National Bank of Egypt",
+      "region": "New Capital · Egypt",
+      "category": "commercial",
+      "image": "./assets/projects/nbe.jpg",
+      "scope": "HVAC · CHW · Plumbing · Firefighting · LOD 200–500 · ISO 19650",
+      "image_source": "Local asset ./assets/projects/ (programme press imagery supplied with portfolio; verify licence before commercial reuse)",
+      "photo_credit": "Public programme / press imagery — credit to be confirmed at hosting",
+      "architectural_caption": "Landmark exterior reference — public press imagery; MEP BIM models withheld under NDA"
+    },
+    {
+      "id": "seashell",
+      "title": "Seashell Ras El Hekma",
+      "region": "North Coast · Egypt",
+      "category": "commercial",
+      "image": "./assets/projects/seashell.jpg",
+      "scope": "HVAC · CHW · Plumbing · Firefighting · LOD 200–500 · ISO 19650",
+      "image_source": "Local asset ./assets/projects/ (programme press imagery supplied with portfolio; verify licence before commercial reuse)",
+      "photo_credit": "Public programme / press imagery — credit to be confirmed at hosting",
+      "architectural_caption": "Landmark exterior reference — public press imagery; MEP BIM models withheld under NDA"
+    },
+    {
+      "id": "dubai-lagoon",
+      "title": "Dubai Lagoon",
+      "region": "Dubai · UAE",
+      "category": "commercial",
+      "image": "./assets/projects/dubai-lagoon.jpg",
+      "scope": "HVAC · CHW · Plumbing · Firefighting · LOD 200–500 · ISO 19650",
+      "image_source": "Local asset ./assets/projects/ (programme press imagery supplied with portfolio; verify licence before commercial reuse)",
+      "photo_credit": "Public programme / press imagery — credit to be confirmed at hosting",
+      "architectural_caption": "Landmark exterior reference — public press imagery; MEP BIM models withheld under NDA"
+    },
+    {
+      "id": "casacook",
+      "title": "Casa Cook",
+      "region": "North Coast · Egypt",
+      "category": "commercial",
+      "image": "./assets/projects/casacook.jpg",
+      "scope": "HVAC · CHW · Plumbing · Firefighting · LOD 200–500 · ISO 19650",
+      "image_source": "Local asset ./assets/projects/ (programme press imagery supplied with portfolio; verify licence before commercial reuse)",
+      "photo_credit": "Public programme / press imagery — credit to be confirmed at hosting",
+      "architectural_caption": "Landmark exterior reference — public press imagery; MEP BIM models withheld under NDA"
+    },
+    {
+      "id": "hacienda",
+      "title": "Hacienda Heneish",
+      "region": "North Coast · Egypt",
+      "category": "commercial",
+      "image": "./assets/projects/hacienda.jpg",
+      "scope": "HVAC · CHW · Plumbing · Firefighting · LOD 200–500 · ISO 19650",
+      "image_source": "Local asset ./assets/projects/ (programme press imagery supplied with portfolio; verify licence before commercial reuse)",
+      "photo_credit": "Public programme / press imagery — credit to be confirmed at hosting",
+      "architectural_caption": "Landmark exterior reference — public press imagery; MEP BIM models withheld under NDA"
+    },
+    {
+      "id": "tag",
+      "title": "TAG City",
+      "region": "New Cairo · Egypt",
+      "category": "commercial",
+      "image": "./assets/projects/tag.jpg",
+      "scope": "HVAC · CHW · Plumbing · Firefighting · LOD 200–500 · ISO 19650",
+      "image_source": "Local asset ./assets/projects/ (programme press imagery supplied with portfolio; verify licence before commercial reuse)",
+      "photo_credit": "Public programme / press imagery — credit to be confirmed at hosting",
+      "architectural_caption": "Landmark exterior reference — public press imagery; MEP BIM models withheld under NDA"
+    }
+  ],
+  "version": "v64",
+  "company_logos": {
+    "dar": "./assets/logos/dar.jpg",
+    "siac": "./assets/logos/siac.jpg",
+    "ccc": "./assets/logos/ccc.jpg",
+    "everest": "./assets/logos/everest.jpg",
+    "cosmos": "./assets/logos/cosmos.jpg",
+    "axelerate": "./assets/logos/axelerate.jpg",
+    "chc": "./assets/logos/chc.jpg"
+  },
+  "flags": {
+    "saudi": "./assets/flags/saudi.png",
+    "egypt": "./assets/flags/egypt.png",
+    "uae": "./assets/flags/uae.png",
+    "rwanda": "./assets/flags/rwanda.png",
+    "usa": "./assets/flags/usa.png"
+  },
+  "software_icons": {
+    "revit": "./assets/icons/revit.png",
+    "navisworks": "./assets/icons/navisworks.png",
+    "acc": "./assets/icons/acc.png",
+    "autocad": "./assets/icons/autocad.png",
+    "csharp": "./assets/icons/csharp.png",
+    "dynamo": "./assets/icons/dynamo.png",
+    "python": "./assets/icons/python.png",
+    "powershell": "./assets/icons/powershell.png"
+  },
+  "merge_note": "Project images upgraded to original 1200px renders, company logos, flags, software icons, hero blueprint canvas, marquee, and long case-study copy merged from the two supplied builds (v34 + alt); 3D engine and widgets retained from v60."
+}
