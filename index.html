@@ -12,6 +12,10 @@
 <meta property="og:image" content="https://ossamaemam.github.io/ossama-Emam-Digital-Construction/assets/og-share-card.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://ossamaemam.github.io/ossama-Emam-Digital-Construction/assets/og-share-card.png">
+<meta property="og:url" content="https://ossamaemam.github.io/ossama-Emam-Digital-Construction/">
+<link rel="canonical" href="https://ossamaemam.github.io/ossama-Emam-Digital-Construction/">
+<meta name="theme-color" content="#f6efe3">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Ossama Fahmy Emam","jobTitle":"Senior MEP BIM Coordinator and C# Revit API Developer","email":"mailto:ossama.fahmy.emam@gmail.com","url":"https://ossamaemam.github.io/ossama-Emam-Digital-Construction/","sameAs":["https://linkedin.com/in/ossama-emam-306a9613b","https://github.com/ossamaemam"],"alumniOf":{"@type":"CollegeOrUniversity","name":"Ain Shams University"},"knowsAbout":["MEP BIM Coordination","Revit API","C#","ISO 19650","Clash Detection","Navisworks"]}</script>
 <link rel="preload" href="./assets/fonts/anton.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="./assets/fonts/manrope-var.woff2" as="font" type="font/woff2" crossorigin><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23171411'/%3E%3Ctext x='15' y='22' font-family='monospace' font-weight='700' font-size='16' fill='%23f5f1e8' text-anchor='middle'%3EO%3C/text%3E%3Ccircle cx='25' cy='24' r='3' fill='%23c2491d'/%3E%3C/svg%3E">
 <script defer src="./assets/vendor/three.min.js"></script>
 <script defer src="./engine-3d.js"></script>
@@ -21,7 +25,8 @@
 <link rel="stylesheet" href="./styles.css">
 </head>
 <body>
-<nav><a class="logo" href="#top" style="text-decoration:none">OSSAMA EMAM<b>.</b></a>
+<a class="skip-link" href="#work">Skip to work</a>
+<nav aria-label="Primary"><a class="logo" href="#top" style="text-decoration:none">OSSAMA EMAM<b>.</b></a>
 <div class="navlinks"><a href="#work">Work</a><a href="#tools">Add-ins</a><a href="#engine">Demo</a><a href="#journey">Career</a><a href="#contact">Contact</a></div>
 <div style="display:flex;gap:10px;align-items:center"><button class="iconbtn burger" id="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="drawer">☰</button><button class="quick-pill" type="button" id="quickPill" aria-haspopup="dialog" aria-label="Open command palette"><span aria-hidden="true">⌘K</span><em>Quick Jump</em></button><button class="iconbtn" id="themeBtn" aria-label="Toggle theme">◐</button><a class="btn" href="assets/Ossama-Fahmy-Emam-CV.pdf" download>Download CV</a></div></nav>
 <div class="drawer" id="drawer" hidden><a href="#work">Work</a><a href="#tools">Add-ins</a><a href="#engine">Demo</a><a href="#journey">Career</a><a href="#contact">Contact</a></div>
@@ -30,14 +35,14 @@
 <div class="role rise"><span>Senior MEP BIM Coordinator</span><span class="role-cs"><b>C#</b> Revit API <em>&amp; Automation</em></span></div>
 <h1 class="rise" style="animation-delay:.1s">Ossama <em>Fahmy</em> Emam<span class="dot">.</span></h1>
 <p class="headline rise" style="animation-delay:.22s">I make MEP models buildable.</p>
-<p class="lede rise" style="animation-delay:.44s">HVAC, chilled water, plumbing &amp; firefighting — clash-free before site, automated in C#.</p>
-<div class="proof rise" style="animation-delay:.54s"><div class="pstat"><b data-count="20" data-delay="550">20</b><i></i><span>Coordination<br>packages</span></div><div class="pstat"><b data-count="5" data-delay="730">5</b><i></i><span>Countries<br>served</span></div><div class="pstat"><b data-count="5" data-delay="910">5</b><i></i><span>Working<br>add-ins</span></div><div class="pstat"><b data-range="200-500" data-delay="1090">200–500</b><i></i><span>LOD<br>range</span></div></div>
-<div class="cta rise" style="animation-delay:.64s"><button class="btn" type="button" id="briefBtn">30s Brief</button><a class="btn ghost" href="#engine">Run the 3D demo</a><a class="btn ghost" href="#contact">Contact</a></div>
+<p class="lede rise" style="animation-delay:.44s">HVAC, CHW, plumbing, firefighting &amp; electrical interfaces — resolved before site, automated in C#.</p>
+<div class="proof rise" style="animation-delay:.54s"><div class="pstat"><b data-count="20" data-delay="550">20</b><i></i><span>Packages</span></div><div class="pstat"><b data-count="5" data-delay="730">5</b><i></i><span>Countries</span></div><div class="pstat"><b data-count="5" data-delay="910">5</b><i></i><span>Add-ins</span></div><div class="pstat"><b data-range="200-500" data-delay="1090">200–500</b><i></i><span>LOD Range</span></div></div>
+<div class="cta rise" style="animation-delay:.64s"><button class="btn" type="button" id="briefBtn">30s Brief</button><a class="btn ghost" href="#engine">Run the 3D demo</a><a class="btn ghost" href="#contact">Contact</a><button class="btn ghost" type="button" id="tourBtn">Guided Tour</button></div>
 </div>
-<figure class="portrait rise" style="animation-delay:.3s"><img src="assets/portrait.webp" alt="Ossama Fahmy Emam"></figure>
+<figure class="portrait rise" style="animation-delay:.3s"><img src="assets/portrait.webp" alt="Ossama Fahmy Emam" width="720" height="900" fetchpriority="high"></figure>
 </header>
 
-<main>
+<main id="main">
 <div class="marquee" aria-hidden="true"><div id="mq"></div></div>
 
 <section id="work" class="section alt">
@@ -45,16 +50,16 @@
     <div class="sec-head reveal">
       <p class="eyebrow">The work — 20 packages</p>
       <h2>20 Coordinated MEP Packages.</h2>
-      <p class="slogan">Mega-projects don't forgive. Neither do I.</p>
-      <p class="lede">Coordinated, clash-resolved, audited — LOD 200–500, ISO 19650.</p>
+      <p class="slogan">Mega-projects don't forgive. Neither do my models.</p>
+      <p class="lede">Clash-resolved, BEP-audited, and submittal-ready — LOD 200–500, ISO 19650.</p>
       <p class="count-note">20 coordination &amp; PMC packages — 18 showcased here; AMAALA covers two zones.</p>
     </div>
     <p class="region-bar">
-      <span class="flag"><img src="./assets/flags/saudi.png" alt="Saudi Arabia flag">KSA · 7 packages</span>
-      <span class="flag"><img src="./assets/flags/egypt.png" alt="Egypt flag">Egypt · 9 packages</span>
-      <span class="flag"><img src="./assets/flags/uae.png" alt="UAE flag">UAE · 2 packages</span>
-      <span class="flag"><img src="./assets/flags/rwanda.png" alt="Rwanda flag">Rwanda · 1 package</span>
-      <span class="flag"><img src="./assets/flags/usa.png" alt="USA flag">USA · 1 package (remote commercial)</span>
+      <span class="flag"><img width="28" height="20" loading="lazy" src="./assets/flags/saudi.png" alt="Saudi Arabia flag">KSA · 7 packages</span>
+      <span class="flag"><img width="28" height="20" loading="lazy" src="./assets/flags/egypt.png" alt="Egypt flag">Egypt · 9 packages</span>
+      <span class="flag"><img width="28" height="20" loading="lazy" src="./assets/flags/uae.png" alt="UAE flag">UAE · 2 packages</span>
+      <span class="flag"><img width="28" height="20" loading="lazy" src="./assets/flags/rwanda.png" alt="Rwanda flag">Rwanda · 1 package</span>
+      <span class="flag"><img width="28" height="20" loading="lazy" src="./assets/flags/usa.png" alt="USA flag">USA · 1 package (remote commercial)</span>
     </p>
     <div class="view-toggle" role="group" aria-label="Project view mode">
       <button type="button" id="viewWall" aria-pressed="true">▶ Flowing Wall</button>
@@ -91,8 +96,8 @@
   <div class="wrap">
     <div class="sec-head reveal">
       <p class="eyebrow">C# automation — add-ins</p>
-      <h2>FIVE C# ADD-INS FOR REVIT</h2>
-      <p class="lede">Tools for routing, cable trays, supports, sheets and QA/QC. Revit 2021–2027.</p>
+      <h2>Five Production Revit Add-ins.</h2>
+      <p class="lede">Routing, NEC/IEC trays, Fischer supports, batch sheets, and QA/QC — Revit 2021–2027 (.NET 4.8 / 8).</p>
     </div>
     <div class="grid-tools" id="toolGrid"></div>
   </div>
@@ -104,7 +109,7 @@
       <p class="eyebrow">Live demo — try it</p>
       <h2>CLASH REROUTING SIMULATION</h2>
       <p class="lede">Press RUN. Three clashes, cleared live.</p>
-      <p class="sim-note"><em>Browser simulation of my add-in logic.</em></p>
+      <p class="sim-note"><em>Browser simulation of my Revit API routing hierarchy (structure &amp; gravity locked).</em></p>
     </div>
     <div class="reveal">
       <div class="engine-grid">
@@ -143,7 +148,8 @@
   <div class="wrap">
     <div class="sec-head reveal">
       <p class="eyebrow">Global delivery — 5 countries</p>
-      <h2>Coordinated in Cairo. Reviewed for 5 countries.</h2>
+      <h2>Coordinated in Cairo. Delivered Across Five Markets.</h2>
+      <p class="slogan">One desk. Five codes. Twenty packages.</p>
       <p class="lede">20 MEP coordination &amp; PMC review packages coordinated from Cairo for KSA (7), Egypt (9), UAE (2), Rwanda (1) and USA (1). Drag the map to tilt it — open a country to focus its arc.</p>
     </div>
     <div class="map-layout reveal">
@@ -162,9 +168,9 @@
     <div class="split">
       <div class="sticky reveal">
         <p class="eyebrow">Track record — career &amp; education</p>
-        <h2>Seven teams, getting bigger.</h2>
-      <p class="slogan">Every team bigger. Every role heavier.</p>
-        <p class="lede">From site MEP engineering to PMC review of international mega-projects — and the automation layer that keeps coordination deterministic.</p>
+        <h2>Seven Teams. Larger Scope Every Move.</h2>
+      <p class="slogan">Bigger sites. Tighter tolerances. Higher accountability.</p>
+        <p class="lede">From mechanical design to PMC review on international mega-projects — backed by rule-based C# automation that makes QA/QC repeatable.</p>
       </div>
       <div class="career-tools reveal">
         <button class="btn small" type="button" id="careerExpandAll">Expand All</button>
@@ -219,10 +225,10 @@
     </div>
     <div class="skills reveal" id="skills">
       <div class="skill-col" data-cat="bim"><h3>BIM &amp; Coordination</h3><ul>
-        <li><img src="./assets/icons/revit.png" alt="">Autodesk Revit 2021–2027</li><li><img src="./assets/icons/navisworks.png" alt="">Navisworks Manage</li><li><img src="./assets/icons/acc.png" alt="">ACC / BIM 360</li><li><img src="./assets/icons/autocad.png" alt="">AutoCAD</li><li>Civil 3D</li><li>HAP (HVAC Loads)</li><li>ISO 19650 · CDE workflow</li><li>EIR / BEP · LOIN</li><li>Builders Work (BWIC)</li><li>Valve access checks</li><li>Insulation clearance</li>
+        <li><img width="22" height="22" loading="lazy" src="./assets/icons/revit.png" alt="">Autodesk Revit 2021–2027</li><li><img width="22" height="22" loading="lazy" src="./assets/icons/navisworks.png" alt="">Navisworks Manage</li><li><img width="22" height="22" loading="lazy" src="./assets/icons/acc.png" alt="">ACC / BIM 360</li><li><img width="22" height="22" loading="lazy" src="./assets/icons/autocad.png" alt="">AutoCAD</li><li>Civil 3D</li><li>HAP (HVAC Loads)</li><li>ISO 19650 / LOIN (BS EN 17412-1)</li><li>CDE (WIP / Shared / Published)</li><li>EIR / BEP / MIDP</li><li>COBie / IFC</li><li>Builders Work (BWIC)</li><li>Valve access checks</li><li>Insulation clearance</li><li>NEC 392 / IEC 61537</li><li>BWIC &amp; insulation clashing</li>
       </ul></div>
       <div class="skill-col" data-cat="dev"><h3>Revit API &amp; Software Dev</h3><ul>
-        <li><img src="./assets/icons/csharp.png" alt="">C#</li><li>.NET Framework 4.8</li><li>.NET 8 / .NET 10</li><li>WPF Modeless UI</li><li>ExternalEvent API</li><li><img src="./assets/icons/python.svg" alt="">Python (pyRevit)</li><li><img src="./assets/icons/dynamo.png" alt="">Dynamo</li><li><img src="./assets/icons/powershell.png" alt="">PowerShell Automation</li><li>OpenXML</li>
+        <li><img width="22" height="22" loading="lazy" src="./assets/icons/csharp.png" alt="">C#</li><li>.NET Framework 4.8</li><li>.NET 8 / .NET 10</li><li>WPF Modeless UI</li><li>ExternalEvent API</li><li><img width="22" height="22" loading="lazy" src="./assets/icons/python.svg" alt="">Python (pyRevit)</li><li><img width="22" height="22" loading="lazy" src="./assets/icons/dynamo.png" alt="">Dynamo</li><li><img width="22" height="22" loading="lazy" src="./assets/icons/powershell.png" alt="">PowerShell Automation</li><li>OpenXML</li>
       </ul></div>
       <div class="skill-col" data-cat="codes"><h3>MEP Codes &amp; Governance</h3><ul>
         <li>ASHRAE</li><li>NFPA 13/14/20</li><li>IPC</li><li>SMACNA</li><li>PMC Submittal &amp; CRS Governance</li>
@@ -234,7 +240,7 @@
 <section id="contact">
   <div class="wrap reveal">
     <p class="eyebrow">Contact</p>
-    <h2>Let's engineer something that ships.</h2>
+    <h2>Let's Engineer Models That Hold Up on Site.</h2>
     <p class="avail">Open to Senior MEP BIM Coordination &amp; C# Revit API / BIM Automation opportunities — GCC (KSA / UAE), Europe, USA, and Remote.</p>
     <div class="hero-actions">
       <a class="btn primary" href="mailto:ossama.fahmy.emam@gmail.com">Email Me</a><button class="btn" type="button" data-copy-email>Copy Email · ossama.fahmy.emam@gmail.com</button>
@@ -257,7 +263,7 @@
     <p><strong>Target roles:</strong> Senior MEP BIM Coordinator · BIM Automation Engineer · C# Revit API Developer</p>
     <div class="kpi-mini">
       <div><b>20</b><span>MEP Packages</span></div>
-      <div><b>5</b><span>Countries<br>served</span></div>
+      <div><b>5</b><span>Countries</span></div>
       <div><b>−40%</b><span>QA/QC Time</span></div>
       <div><b>2021–2027</b><span>Revit API</span></div>
     </div>
