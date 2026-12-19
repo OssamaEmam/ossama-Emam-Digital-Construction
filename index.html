@@ -192,16 +192,22 @@
         <button class="btn small" type="button" id="careerExpandAll">Expand All</button>
         <button class="btn small" type="button" id="careerCollapseAll">Collapse All</button>
       </div>
-      <div class="gantt-strip reveal" aria-label="Career timeline 2022 to 2026">
-  <div class="gantt-head"><span>Schedule</span><span>2022</span><span>2023</span><span>2024</span><span>2025</span><span>2026</span></div>
-  <div class="gantt-bar-row"><span>CHC</span><div class="gantt-track"><span class="gantt-fill" style="left:0%;width:24%"></span></div></div>
-  <div class="gantt-bar-row"><span>Cosmos</span><div class="gantt-track"><span class="gantt-fill" style="left:20%;width:45%"></span></div></div>
-  <div class="gantt-bar-row"><span>AXELERATE</span><div class="gantt-track"><span class="gantt-fill" style="left:40%;width:23%"></span></div></div>
-  <div class="gantt-bar-row"><span>Everest</span><div class="gantt-track"><span class="gantt-fill" style="left:65%;width:7%"></span></div></div>
-  <div class="gantt-bar-row"><span>CCC</span><div class="gantt-track"><span class="gantt-fill" style="left:70%;width:20%"></span></div></div>
-  <div class="gantt-bar-row"><span>SIAC</span><div class="gantt-track"><span class="gantt-fill" style="left:88%;width:10%"></span></div></div>
-  <div class="gantt-bar-row"><span>DAR</span><div class="gantt-track"><span class="gantt-fill" style="left:97%;width:3%"></span></div></div>
-</div>
+      <div class="career-tower-wrap reveal" aria-label="Interactive 3D career elevation tower">
+        <div class="tower-head">
+          <span class="tower-kicker">3D Career Elevation</span>
+          <span class="tower-hint">Hover a floor · Click to inspect</span>
+        </div>
+        <div class="career-tower" id="careerTower">
+          <button type="button" class="tfloor is-top" data-career-idx="0" style="--lvl:#c2410c;--w:82%"><b>RF</b><span>DAR Al-Handasah</span><em>PMC · 2026–Now</em></button>
+          <button type="button" class="tfloor" data-career-idx="1" style="--lvl:#0f766e;--w:86%"><b>L06</b><span>SIAC Construction</span><em>AMAALA · HSR</em></button>
+          <button type="button" class="tfloor" data-career-idx="2" style="--lvl:#1d5f8a;--w:90%"><b>L05</b><span>CCC</span><em>RUWAIS · Bugesera</em></button>
+          <button type="button" class="tfloor" data-career-idx="3" style="--lvl:#5b4a8a;--w:84%"><b>L04</b><span>Everest Designs</span><em>Tier-IV DC</em></button>
+          <button type="button" class="tfloor" data-career-idx="4" style="--lvl:#1f7a4c;--w:94%"><b>L03</b><span>Cosmos Engineers</span><em>NEOM · SAMI</em></button>
+          <button type="button" class="tfloor" data-career-idx="5" style="--lvl:#b45309;--w:80%"><b>L02</b><span>AXELERATE</span><em>USA · Remote</em></button>
+          <button type="button" class="tfloor" data-career-idx="6" style="--lvl:#a03a5c;--w:92%"><b>L01</b><span>CHC Consultant</span><em>Design · KSA/UAE</em></button>
+          <button type="button" class="tfloor is-fnd" data-career-idx="7" style="--lvl:#173f5f;--w:100%"><b>FND</b><span>Ain Shams Eng.</span><em>B.Sc. 2022</em></button>
+        </div>
+      </div>
       <div class="rows reveal" id="careerRows">
         <div class="row"><span class="when"><span class="when-date">Nov 2026 – Present</span><span class="when-tag">PMC consultancy</span></span><div>
           <h3>MEP BIM Coordinator (CTSU / PMC)</h3>
@@ -232,9 +238,9 @@
           <h3>MEP Engineer</h3><div class="org-head"><img class="org-logo" src="./assets/logos/chc.jpg" alt="Crown Home Consultants (CHC) logo" loading="lazy"><div class="org-meta"><span class="org">Crown Home Consultants (CHC)</span></div></div>
           <p>Mechanical design and coordination fundamentals on live projects.</p>
         </div></div>
-        <div class="row"><span class="when">Education</span><div>
+        <div class="row"><span class="when"><span class="when-date">Class of 2022</span><span class="when-tag">Education</span></span><div>
           <h3>B.Sc. Mechanical Power Engineering</h3>
-          <span class="org">Ain Shams University (Class of 2022)</span>
+          <div class="org-head"><img class="org-logo" src="./assets/logos/ain-shams.png" alt="Ain Shams University logo" loading="lazy"><div class="org-meta"><span class="org">Ain Shams University</span><span class="org-loc">Faculty of Engineering · Cairo, Egypt</span></div></div>
           <p>BIM Diploma, Muttaheda Training Center · MEP Diploma, Ain Shams University.</p>
         </div></div>
       </div>
