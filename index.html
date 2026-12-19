@@ -92,11 +92,17 @@
 <section id="tools" class="section">
   <div class="wrap">
     <div class="sec-head reveal">
-      <p class="eyebrow">C# automation — add-ins</p>
+      <p class="eyebrow">C# .NET · Revit API</p>
       <h2>Five Production Revit Add-ins.</h2>
-      <p class="lede">Routing, NEC/IEC trays, Fischer supports, batch sheets, and QA/QC — Revit 2021–2027 (.NET 4.8 / 8).</p>
+      <p class="lede">Routing, NEC/IEC trays, Fischer supports, batch sheets, and QA/QC — Revit 2021–2027 (.NET 4.8 / 8). Flip any card for the architecture.</p>
     </div>
-    <div class="grid-tools" id="toolGrid"></div>
+    <div class="filters tool-filters" id="toolFilters" role="group" aria-label="Filter add-ins">
+      <button type="button" data-tool-filter="all" aria-pressed="true">All Add-ins (5)</button>
+      <button type="button" data-tool-filter="routing" aria-pressed="false">MEP Routing (3)</button>
+      <button type="button" data-tool-filter="sheets" aria-pressed="false">Views &amp; Sheets (1)</button>
+      <button type="button" data-tool-filter="qaqc" aria-pressed="false">QA/QC (1)</button>
+    </div>
+    <div class="grid-tools" id="toolGrid" data-tool-count="5" aria-label="Production Revit add-ins"></div>
   </div>
 </section>
 
