@@ -18,8 +18,6 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Ossama Fahmy Emam","jobTitle":"Senior BIM Coordinator, BIM Developer, and Automation Specialist","email":"mailto:ossama.fahmy.emam@gmail.com","url":"https://ossamaemam.github.io/ossama-Emam-Digital-Construction/","sameAs":["https://linkedin.com/in/ossama-emam-306a9613b"],"alumniOf":{"@type":"CollegeOrUniversity","name":"Ain Shams University"},"knowsAbout":["MEP BIM Coordination","Revit API","C# .NET","WPF MVVM","OpenCV","ISO 19650","Clash Detection","Navisworks"]}</script>
 <link rel="preload" href="./assets/fonts/anton.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="./assets/fonts/manrope-var.woff2" as="font" type="font/woff2" crossorigin><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23171411'/%3E%3Ctext x='15' y='22' font-family='monospace' font-weight='700' font-size='16' fill='%23f5f1e8' text-anchor='middle'%3EO%3C/text%3E%3Ccircle cx='25' cy='24' r='3' fill='%23c2491d'/%3E%3C/svg%3E">
 <script defer src="./assets/vendor/three.min.js"></script>
-<script defer src="./addins-3d.js"></script>
-<script defer src="./gotham-bim-live.js"></script>
 
 
 
@@ -29,14 +27,16 @@
 <a class="skip-link" href="#work">Skip to work</a>
 <nav aria-label="Primary"><a class="logo" href="#top" style="text-decoration:none">OSSAMA EMAM<b>.</b></a>
 <div class="navlinks nav-capsule" role="list">
+<a href="#engine" data-nav="engine"><span>MEP Lab</span></a>
 <a href="#work" data-nav="work"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg><span>Work</span></a>
 <a href="#tools" data-nav="tools"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 3 7v10l9 5 9-5V7l-9-5Z"/><path d="m3 7 9 5 9-5M12 22V12"/></svg><span>Add-ins &amp; Apps</span></a>
 
+<a href="#map" data-nav="map"><span>5 Markets</span></a>
 <a href="#journey" data-nav="journey"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg><span>Career</span></a>
 <a href="#contact" data-nav="contact"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 2 11 13"/><path d="m22 2-7 20-4-9-9-4 20-7Z"/></svg><span>Contact</span></a>
 </div>
-<div class="nav-right"><button class="iconbtn burger" id="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="drawer">☰</button><button class="search-pill" type="button" id="quickPill" aria-haspopup="dialog" aria-label="Search or quick jump"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span>Search</span><kbd>⌘K</kbd></button><button class="iconbtn" id="themeBtn" type="button" aria-label="Switch to night mode" aria-pressed="false" title="Switch to night mode">☾</button><a class="btn nav-cv" href="assets/Ossama-Fahmy-Emam-CV.pdf" download>Download CV</a></div></nav>
-<div class="drawer" id="drawer" hidden><a href="#work">Work</a><a href="#tools">Add-ins &amp; Apps</a><a href="#journey">Career</a><a href="#contact">Contact</a></div>
+<div class="nav-right"><button class="iconbtn burger" id="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="drawer">☰</button><button class="search-pill" type="button" id="cmdkTrigger" aria-haspopup="dialog" aria-label="Search or quick jump"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span>Search</span><kbd>⌘K</kbd></button><button class="iconbtn" id="motionToggle" type="button" aria-pressed="false" title="Pause or resume animations">⏸</button><button class="iconbtn" id="themeToggle" type="button" aria-label="Switch to night mode" aria-pressed="false" title="Switch to night mode">☾</button></div></nav>
+<div class="drawer" id="drawer" hidden><a href="#engine">MEP Lab</a><a href="#work">Work</a><a href="#tools">Add-ins &amp; Apps</a><a href="#journey">Career</a><a href="#contact">Contact</a></div>
 
 <header class="hero" id="top"><div class="hero-copy">
 <div class="role rise"><span>Senior BIM Coordinator</span><span class="role-cs"><b>C#</b> BIM Developer <em>&amp; Automation Specialist</em></span></div>
@@ -44,13 +44,130 @@
 <p class="headline rise" style="animation-delay:.22s">I make MEP models buildable.</p>
 <p class="lede hero-scope">Clash-free MEP (HVAC, Plumbing, Firefighting &amp; Electrical) integrated with Architecture, RC Structure &amp; Steel &mdash; <strong>IFC-ready.</strong></p>
 <div class="proof rise" style="animation-delay:.54s"><div class="pstat"><b data-count="20" data-delay="550">20</b><i></i><span>Packages</span></div><div class="pstat"><b data-count="5" data-delay="730">5</b><i></i><span>Countries</span></div><div class="pstat"><b data-count="10" data-delay="910" id="heroToolCount">10</b><i></i><span>Add-ins &amp; Apps</span></div><div class="pstat"><b data-range="200-500" data-delay="1090">200–500</b><i></i><span>LOD Range</span></div></div>
-<div class="cta rise" style="animation-delay:.64s"><button class="btn" type="button" id="briefBtn">30s Brief</button><a class="btn ghost" href="#tools">See the 10 tools</a><a class="btn ghost" href="#contact">Contact</a><button class="btn ghost" type="button" id="tourBtn">Guided Tour</button></div>
+<div class="cta rise" style="animation-delay:.64s"><button class="btn" type="button" id="briefBtn">60-Second Brief</button><a class="btn ghost" href="#tools">Explore 10 Tools</a><a class="btn ghost" href="./assets/Ossama-Fahmy-Emam-CV.pdf" download>Download CV</a><button class="btn ghost" type="button" data-copy-email>Copy Email</button><a class="btn ghost" href="#contact">Contact</a><button class="btn ghost" type="button" id="tourBtn">Guided Tour</button></div>
 </div>
-<figure class="portrait rise" style="animation-delay:.3s"><img src="assets/portrait.webp" alt="Ossama Fahmy Emam" width="720" height="900" fetchpriority="high"></figure>
+<figure class="portrait rise" style="animation-delay:.3s" aria-label="Ossama Fahmy Emam portrait"><div class="portrait-frame"><img id="heroPortrait" src="./assets/portrait.webp" alt="Ossama Fahmy Emam — Senior MEP BIM Coordinator" width="340" height="425" decoding="async" fetchpriority="high"></div></figure>
 </header>
 
 <main id="main">
 <div class="marquee" aria-hidden="true"><div id="mq"></div></div>
+
+<section id="engine" class="section">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <p class="eyebrow">Proof Before Claims · Interactive Engineering Lab</div>
+        <h2 class="sec-title">See the Automation Work, Not Just the Pitch.</h2>
+        <p class="sec-sub">Live Canvas 2D engineering proofs: manual-vs-add-in 45° clash rerouting race, Revit MEP Ribbon simulator, man-hour ROI calculator, and ISO 19650 CDE governance.</p>
+      </div>
+    </div>
+
+    <div class="lab-tabs" role="tablist" aria-label="MEP Automation Lab Tabs">
+      <button type="button" class="lab-tab active" role="tab" aria-selected="true" data-lab="race">01 · By Hand vs. Add-in Race</button>
+      <button type="button" class="lab-tab" role="tab" aria-selected="false" data-lab="ribbon">02 · Revit MEP Ribbon</button>
+      <button type="button" class="lab-tab" role="tab" aria-selected="false" data-lab="roi">03 · ROI Proof Ledger</button>
+      <button type="button" class="lab-tab" role="tab" aria-selected="false" data-lab="cde">04 · ISO 19650 CDE Gate</button>
+    </div>
+
+    <div class="lab-panel active" id="lab-race" role="tabpanel">
+      <div class="lab-bar">
+        <div>
+          <strong>45° Clash Offset Rerouting · 24 MEP Intersections</strong>
+          <p class="lab-meta">Manual Revit split-and-offset drafting vs. OssamaEmam BIM Master Suite rule-based C# execution.</p>
+        </div>
+        <div class="lab-actions">
+          <button type="button" class="btn-chip primary" id="replayRaceBtn">↻ Replay Race</button>
+          <button type="button" class="btn-chip" id="toggleRaceStateBtn">State: Solved (45°)</button>
+        </div>
+      </div>
+      <div class="lab-canvas-box"><canvas id="raceCanvas" aria-label="Manual vs automated clash rerouting speed comparison"></canvas></div>
+    </div>
+
+    <div class="lab-panel" id="lab-ribbon" role="tabpanel">
+      <div class="ribbon-shell">
+        <div class="ribbon-tabs" role="tablist">
+          <button type="button" class="rib-tab active" role="tab" aria-selected="true" data-ribtab="coord">Coordination</button>
+          <button type="button" class="rib-tab" role="tab" aria-selected="false" data-ribtab="sizing">Sizing &amp; QA/QC</button>
+          <button type="button" class="rib-tab" role="tab" aria-selected="false" data-ribtab="sheets">Sheets &amp; Export</button>
+        </div>
+        <div class="ribbon-cmds" id="ribbonCmds"></div>
+        <div class="ribbon-grid">
+          <div class="ribbon-canvas-box"><canvas id="ribbonCanvas" aria-label="Live Revit command preview"></canvas></div>
+          <div class="ribbon-info">
+            <div class="eyebrow" id="ribTag">REVIT 2021–2027 · C# API</div>
+            <h3 id="ribTitle">Connected 45° Clash Rerouter</h3>
+            <p id="ribDesc"></p>
+            <div class="ribbon-badges">
+              <span class="tool-badge" id="ribRoi">Days → ~10 min/floor</span>
+              <span class="kind-pill" id="ribStd">ASHRAE / SMACNA</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="lab-panel" id="lab-roi" role="tabpanel">
+      <div class="roi-grid">
+        <div>
+          <h3>MEP Coordination Time-Savings Estimator</h3>
+          <p class="lab-meta">Explicit baseline: 14 min manual clash fix vs. 1.5 min C# automated fix + QA review; 45 min manual A1 sheet setup vs. 4 min batch creation.</p>
+          <label class="roi-slider"><span>Project Floors <strong id="valFloors">12</strong></span><input type="range" id="inFloors" min="2" max="40" value="12"></label>
+          <label class="roi-slider"><span>MEP Clashes / Floor <strong id="valClashes">45</strong></span><input type="range" id="inClashes" min="10" max="150" value="45"></label>
+          <label class="roi-slider"><span>A1 Sheets / Floor <strong id="valSheets">8</strong></span><input type="range" id="inSheets" min="2" max="20" value="8"></label>
+        </div>
+        <div class="roi-outputs">
+          <div class="roi-kpi"><span>Manual Baseline</span><strong id="outManual">198 hrs</strong></div>
+          <div class="roi-kpi"><span>With C# Automation</span><strong id="outAuto">20 hrs</strong></div>
+          <div class="roi-kpi accent"><span>Net Hours Saved</span><strong id="outSaved">178 hrs</strong></div>
+          <div class="roi-kpi"><span>Engineer Weeks Freed</span><strong id="outWeeks">4.5 wks</strong></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="lab-panel" id="lab-cde" role="tabpanel">
+      <div class="cde-steps" id="cdeSteps">
+        <button type="button" class="cde-step active" data-cde="0">01 · WIP (S0)<small>Discipline Authoring</small></button>
+        <button type="button" class="cde-step" data-cde="1">02 · SHARED (S1–S4)<small>Cross-Trade Clashes</small></button>
+        <button type="button" class="cde-step" data-cde="2">03 · PUBLISHED (A1)<small>IFC / Construction</small></button>
+        <button type="button" class="cde-step" data-cde="3">04 · ARCHIVED (CR)<small>COBie &amp; As-Built</small></button>
+      </div>
+      <div class="cde-detail" id="cdeDetail"></div>
+      <div class="proof-table-wrap">
+        <table class="proof-table">
+          <thead>
+            <tr><th>Governance Gate (NDA-Sanitized)</th><th>Engineering Baseline</th><th>Automated QA/QC Check</th><th>Deliverable</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Clash &amp; Clearance</td><td>120mm clear of insulation &amp; hangers</td><td>Priority routing + hard/soft clash matrix</td><td>Zero-critical Navisworks XML &amp; CRS</td></tr>
+            <tr><td>Hydraulic &amp; Sizing</td><td>ASHRAE / SMACNA / NFPA 13 / IPC</td><td>Equal-friction velocity &amp; 1%–2% slope audit</td><td>Balanced Revit systems &amp; zero open ends</td></tr>
+            <tr><td>Information Exchange</td><td>ISO 19650 / BS EN 17412-1 / EIR-BEP</td><td>Parameter regex &amp; LOIN completeness check</td><td>MIDP/TIDP compliant IFC &amp; COBie</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="tools" class="section">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="eyebrow">C# .NET · Revit API · Standalone Desktop Software</p>
+      <h2>10 Production Add-ins &amp; BIM Apps.</h2>
+      <p class="lede">From a 21-command multi-version Revit platform (.NET 4.8 / 8 / 10) to standalone OpenCV drawing comparers, ASHRAE duct sizers, and cross-CAD utilities. Filter by type or flip any card for architecture.</p>
+    </div>
+    <div class="filters tool-filters" id="toolFilters" role="group" aria-label="Filter Revit add-ins and standalone software">
+      <button type="button" data-tool-filter="all" aria-pressed="true">All Tools (10)</button>
+      <button type="button" data-tool-filter="addin" aria-pressed="false">Revit Add-Ins (8)</button>
+      <button type="button" data-tool-filter="software" aria-pressed="false">Standalone Desktop Software (2)</button>
+    </div>
+    <div class="tool-spotlight" id="toolSpotlight" aria-label="Flagship BIM Platforms"></div>
+    <div class="grid-tools" id="toolGrid" data-tool-count="8" aria-label="Production Revit add-ins and desktop software"></div>
+  </div>
+</section>
+
+
+
+
 
 <section id="work" class="section alt">
   <div class="wrap">
@@ -69,8 +186,8 @@
       <span class="flag"><img width="28" height="20" loading="lazy" src="./assets/flags/usa.png" alt="USA flag">USA · 1 package (remote commercial)</span>
     </p>
     <div class="view-toggle" role="group" aria-label="Project view mode">
-      <button type="button" id="viewWall" aria-pressed="true">▶ Flowing Wall</button>
-      <button type="button" id="viewGrid" aria-pressed="false">Grid</button>
+      <button type="button" id="viewWall" aria-pressed="false">▶ Flowing Wall</button>
+      <button type="button" id="viewGrid" aria-pressed="true">Grid</button>
       <button type="button" id="viewFlow" aria-pressed="false">3D Coverflow</button>
       <span class="flow-nav" id="flowNav" hidden>
         <button type="button" id="flowPrev" aria-label="Previous project">←</button>
@@ -84,29 +201,11 @@
       <button type="button" data-filter="industrial" aria-pressed="false">Industrial &amp; Aviation (7 cards)</button>
       <button type="button" data-filter="commercial" aria-pressed="false">Commercial &amp; Landmarks (7 cards)</button>
     </div>
-    <div class="flow-wall" id="flowWall" aria-label="Projects flowing. Tap any project for details."></div>
-    <div class="grid-work" id="projectGrid" hidden tabindex="0" aria-label="Projects. In coverflow mode use left and right arrow keys."></div>
+    <div class="flow-wall" id="flowWall" hidden aria-label="Projects flowing. Tap any project for details."></div>
+    <div class="grid-work" id="projectGrid" tabindex="0" aria-label="Projects. In coverflow mode use left and right arrow keys."></div>
     <p class="nda-note">Model views and client registers remain confidential under NDA.</p>
   </div>
 </section>
-
-<section id="tools" class="section">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <p class="eyebrow">C# .NET · Revit API · Standalone Desktop Software</p>
-      <h2>10 Production Add-ins &amp; BIM Apps.</h2>
-      <p class="lede">From a 21-command multi-version Revit platform (.NET 4.8 / 8 / 10) to standalone OpenCV drawing comparers, ASHRAE duct sizers, and cross-CAD utilities. Filter by type or flip any card for architecture.</p>
-    </div>
-    <div class="filters tool-filters" id="toolFilters" role="group" aria-label="Filter Revit add-ins and standalone software">
-      <button type="button" data-tool-filter="all" aria-pressed="true">All Tools (10)</button>
-      <button type="button" data-tool-filter="addin" aria-pressed="false">Revit Add-Ins (8)</button>
-      <button type="button" data-tool-filter="software" aria-pressed="false">Standalone Desktop Software (2)</button>
-    </div>
-    <div class="grid-tools" id="toolGrid" data-tool-count="10" aria-label="Production Revit add-ins and desktop software"></div>
-  </div>
-</section>
-
-
 
 
 <section id="map" class="section">
@@ -239,18 +338,30 @@
       <a class="btn primary" href="mailto:ossama.fahmy.emam@gmail.com">Email Me</a><button class="btn" type="button" data-copy-email>Copy Email · ossama.fahmy.emam@gmail.com</button>
       <a class="btn" data-linkedin href="https://linkedin.com/in/ossama-emam-306a9613b" target="_blank" rel="noopener">LinkedIn ↗</a>
       <a class="btn" data-cv href="./assets/Ossama-Fahmy-Emam-CV.pdf" target="_blank" rel="noopener">Download CV (PDF)</a>
+      <button class="btn" type="button" data-open-recruiter>60-Second Printable Brief</button>
     </div>
   </div>
 </section>
 </main>
 
-<footer>© 2026 OSSAMA FAHMY EMAM &middot; <em>Built in the dark. Proven on site.</em></footer>
+<footer class="tblock" aria-label="Engineering Title Block">
+  <div class="wrap">
+    <div class="tb-grid">
+      <div class="tb-cell"><small>Project</small><strong>OSSAMA FAHMY EMAM · MEP BIM &amp; AUTOMATION</strong></div>
+      <div class="tb-cell"><small>Drawn By</small><strong>O. F. Emam</strong></div>
+      <div class="tb-cell"><small>Discipline</small><strong>MEP · C# Revit API (2021–2027)</strong></div>
+      <div class="tb-cell"><small>Standard</small><strong>ISO 19650 · LOD 200–500</strong></div>
+      <div class="tb-cell"><small>Revision</small><strong>v166 · IFC</strong></div>
+    </div>
+    <p class="tb-copy">© 2026 OSSAMA FAHMY EMAM — ALL RIGHTS RESERVED · <em>Built in the dark. Proven on site.</em></p>
+  </div>
+</footer>
 
 
 <div class="modal-back drawer-back" id="recruiterModal" hidden>
   <div class="modal recruiter-drawer" role="dialog" aria-modal="true" aria-labelledby="recruiterTitle">
     <button class="icon-btn close" type="button" data-close aria-label="Close">✕</button>
-    <p class="eyebrow">⚡ 30s Recruiter Brief</p>
+    <p class="eyebrow">⚡ 60-Second Recruiter Brief</p>
     <h2 id="recruiterTitle">Ossama Fahmy Emam</h2>
     <p><strong>Target roles:</strong> Senior BIM Coordinator · BIM Developer · Automation Specialist</p>
     <div class="kpi-mini">
@@ -310,6 +421,9 @@
   <button type="button" id="tourStop" class="ghost">✕</button>
 </div>
 <div class="stickybar"><a href="assets/Ossama-Fahmy-Emam-CV.pdf" download>CV</a><a href="mailto:ossama.fahmy.emam@gmail.com">Email</a><a href="https://linkedin.com/in/ossama-emam-306a9613b">LinkedIn</a></div>
-<script src="./app.js"></script>
+<script src="./gotham-bim-live.js" defer></script>
+<script src="./addins-3d.js" defer></script>
+<script src="./mep-lab.js" defer></script>
+<script src="./app.js" defer></script>
 </body>
 </html>
