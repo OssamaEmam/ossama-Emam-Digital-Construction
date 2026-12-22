@@ -66,38 +66,23 @@
 <main id="main">
 <div class="marquee" aria-hidden="true"><div id="mq"></div></div>
 
-<section id="engine" class="section">
+<section id="engine" class="section ceiling-showcase">
   <div class="wrap">
-    <div class="sec-head">
-      <div>
-        <p class="eyebrow">Proof Before Claims · Interactive Engineering Lab</div>
-        <h2 class="sec-title">See the Automation Work, Not Just the Pitch.</h2>
-        <p class="sec-sub">Live Canvas 2D engineering proofs: manual-vs-add-in 45° clash rerouting race, Revit MEP Ribbon simulator, man-hour ROI calculator, and ISO 19650 CDE governance.</p>
-      </div>
+    <div class="ceiling-head">
+      <p class="eyebrow">The work, in one picture</p>
+      <h2>One ceiling. Four systems.<br><em>Everything in its place.</em></h2>
+      <p>HVAC, chilled water, plumbing and firefighting — coordinated before they reach site.</p>
     </div>
-
+    <figure class="ceiling-stage">
+      <canvas id="ceilingCanvas" aria-label="Animated coordinated MEP ceiling: HVAC duct, chilled-water pipes, plumbing and firefighting lines running in clear parallel routes"></canvas>
+      <figcaption><span class="sys hvac">HVAC</span><span class="sys chw">Chilled Water</span><span class="sys plumb">Plumbing</span><span class="sys fire">Firefighting</span><strong>Clash-free · IFC-ready</strong></figcaption>
+    </figure>
     <div class="lab-tabs" role="tablist" aria-label="MEP Automation Lab Tabs">
-      <button type="button" class="lab-tab active" role="tab" aria-selected="true" data-lab="race">01 · By Hand vs. Add-in Race</button>
-      <button type="button" class="lab-tab" role="tab" aria-selected="false" data-lab="ribbon">02 · Revit MEP Ribbon</button>
-      <button type="button" class="lab-tab" role="tab" aria-selected="false" data-lab="roi">03 · ROI Proof Ledger</button>
-      <button type="button" class="lab-tab" role="tab" aria-selected="false" data-lab="cde">04 · ISO 19650 CDE Gate</button>
+      <button type="button" class="lab-tab active" role="tab" aria-selected="true" data-lab="ribbon">01 · Revit MEP Ribbon</button>
+      <button type="button" class="lab-tab" role="tab" aria-selected="false" data-lab="roi">02 · ROI Proof Ledger</button>
+      <button type="button" class="lab-tab" role="tab" aria-selected="false" data-lab="cde">03 · ISO 19650 CDE Gate</button>
     </div>
-
-    <div class="lab-panel active" id="lab-race" role="tabpanel">
-      <div class="lab-bar">
-        <div>
-          <strong>45° Clash Offset Rerouting · 24 MEP Intersections</strong>
-          <p class="lab-meta">Manual Revit split-and-offset drafting vs. OssamaEmam BIM Master Suite rule-based C# execution.</p>
-        </div>
-        <div class="lab-actions">
-          <button type="button" class="btn-chip primary" id="replayRaceBtn">↻ Replay Race</button>
-          <button type="button" class="btn-chip" id="toggleRaceStateBtn">State: Solved (45°)</button>
-        </div>
-      </div>
-      <div class="lab-canvas-box"><canvas id="raceCanvas" aria-label="Manual vs automated clash rerouting speed comparison"></canvas></div>
-    </div>
-
-    <div class="lab-panel" id="lab-ribbon" role="tabpanel">
+    <div class="lab-panel active" id="lab-ribbon" role="tabpanel">
       <div class="ribbon-shell">
         <div class="ribbon-tabs" role="tablist">
           <button type="button" class="rib-tab active" role="tab" aria-selected="true" data-ribtab="coord">Coordination</button>
@@ -378,7 +363,7 @@
     <div class="tb-grid">
       <div class="tb-cell tb-proj"><small>Project</small><strong>OSSAMA FAHMY EMAM · MEP BIM &amp; AUTOMATION</strong></div>
       <div class="tb-cell"><small>Drawn By</small><strong>O. F. Emam</strong></div>
-      <div class="tb-cell"><small>Revision</small><strong>v168 · IFC</strong></div>
+      <div class="tb-cell"><small>Revision</small><strong>v169 · IFC</strong></div>
       <div class="tb-cell"><small>Discipline</small><strong>MEP · C# Revit API</strong></div>
       <div class="tb-cell"><small>Standard</small><strong>ISO 19650 · LOD 200–500</strong></div>
     </div>
