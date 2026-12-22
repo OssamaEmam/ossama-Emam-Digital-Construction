@@ -203,6 +203,7 @@
       <button type="button" id="viewWall" aria-pressed="false">▶ Flowing Wall</button>
       <button type="button" id="viewGrid" aria-pressed="true">Grid</button>
       <button type="button" id="viewFlow" aria-pressed="false">3D Coverflow</button>
+      <button type="button" id="viewIndex" aria-pressed="false">Executive Index</button>
       <span class="flow-nav" id="flowNav" hidden>
         <button type="button" id="flowPrev" aria-label="Previous project">←</button>
         <span id="flowCount" class="mono"></span>
@@ -215,8 +216,22 @@
       <button type="button" data-filter="industrial" aria-pressed="false">Industrial &amp; Aviation (7 cards)</button>
       <button type="button" data-filter="commercial" aria-pressed="false">Commercial &amp; Landmarks (7 cards)</button>
     </div>
+    <div class="archive-tools">
+      <input type="search" id="projSearch" placeholder="Search project, place or scope…" aria-label="Search projects">
+      <div class="country-filters" id="countryFilters" role="group" aria-label="Filter projects by country">
+        <button type="button" data-country="all" aria-pressed="true">All markets</button>
+        <button type="button" data-country="KSA" aria-pressed="false">KSA · 7</button>
+        <button type="button" data-country="Egypt" aria-pressed="false">Egypt · 9</button>
+        <button type="button" data-country="UAE" aria-pressed="false">UAE · 2</button>
+        <button type="button" data-country="Rwanda" aria-pressed="false">Rwanda · 1</button>
+      </div>
+      <p class="archive-count" id="archiveCount" aria-live="polite"></p>
+    </div>
     <div class="flow-wall" id="flowWall" hidden aria-label="Projects flowing. Tap any project for details."></div>
     <div class="grid-work" id="projectGrid" tabindex="0" aria-label="Projects. In coverflow mode use left and right arrow keys."></div>
+    <div class="index-wrap" id="projectIndexWrap" hidden>
+      <table class="index-table"><thead><tr><th>Package</th><th>Location</th><th>Sector</th><th>Scope</th></tr></thead><tbody id="projectIndexBody"></tbody></table>
+    </div>
     <p class="nda-note">Model views and client registers remain confidential under NDA.</p>
   </div>
 </section>
@@ -352,7 +367,7 @@
       <a class="btn primary" href="mailto:ossama.fahmy.emam@gmail.com">Email Me</a><button class="btn" type="button" data-copy-email>Copy Email · ossama.fahmy.emam@gmail.com</button>
       <a class="btn" data-linkedin href="https://linkedin.com/in/ossama-emam-306a9613b" target="_blank" rel="noopener">LinkedIn ↗</a>
       <a class="btn" data-cv href="./assets/Ossama-Fahmy-Emam-CV.pdf" target="_blank" rel="noopener">Download CV (PDF)</a>
-      <button class="btn" type="button" data-open-recruiter>60-Second Printable Brief</button>
+      <button class="btn" type="button" data-open-recruiter>60-Second Brief</button><a class="btn" href="./60-seconds.html">Printable 60-Second Page</a>
     </div>
   </div>
 </section>
@@ -363,7 +378,7 @@
     <div class="tb-grid">
       <div class="tb-cell tb-proj"><small>Project</small><strong>OSSAMA FAHMY EMAM · MEP BIM &amp; AUTOMATION</strong></div>
       <div class="tb-cell"><small>Drawn By</small><strong>O. F. Emam</strong></div>
-      <div class="tb-cell"><small>Revision</small><strong>v167 · IFC</strong></div>
+      <div class="tb-cell"><small>Revision</small><strong>v168 · IFC</strong></div>
       <div class="tb-cell"><small>Discipline</small><strong>MEP · C# Revit API</strong></div>
       <div class="tb-cell"><small>Standard</small><strong>ISO 19650 · LOD 200–500</strong></div>
     </div>
@@ -395,7 +410,7 @@
       <a class="btn primary" data-cv href="./assets/Ossama-Fahmy-Emam-CV.pdf" target="_blank" rel="noopener">Download CV</a>
       <a class="btn" data-linkedin href="https://linkedin.com/in/ossama-emam-306a9613b" target="_blank" rel="noopener">LinkedIn</a>
       <button class="btn" type="button" data-copy-email>Copy Email</button>
-      <button class="btn" type="button" id="recruiterPrint">Print summary</button>
+      <button class="btn" type="button" id="recruiterPrint">Print summary</button><a class="btn" href="./60-seconds.html">Open printable page</a>
     </div>
   </div>
 </div>
