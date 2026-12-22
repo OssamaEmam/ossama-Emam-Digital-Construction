@@ -39,8 +39,8 @@
 <div class="drawer" id="drawer" hidden role="region" aria-label="Mobile Navigation">
   <div class="drawer-list">
     <a href="#engine" class="drawer-row"><span class="dr-num">01</span><span class="dr-lbl">MEP Automation Lab</span><span class="dr-arr">→</span></a>
-    <a href="#tools" class="drawer-row"><span class="dr-num">02</span><span class="dr-lbl">10 Add-ins &amp; Apps</span><span class="dr-arr">→</span></a>
-    <a href="#work" class="drawer-row"><span class="dr-num">03</span><span class="dr-lbl">20 Coordinated Packages</span><span class="dr-arr">→</span></a>
+    <a href="#work" class="drawer-row"><span class="dr-num">02</span><span class="dr-lbl">20 Coordinated Packages</span><span class="dr-arr">→</span></a>
+    <a href="#tools" class="drawer-row"><span class="dr-num">03</span><span class="dr-lbl">10 Add-ins &amp; Apps</span><span class="dr-arr">→</span></a>
     <a href="#map" class="drawer-row"><span class="dr-num">04</span><span class="dr-lbl">5 Global Markets</span><span class="dr-arr">→</span></a>
     <a href="#journey" class="drawer-row"><span class="dr-num">05</span><span class="dr-lbl">Career Elevation &amp; Stack</span><span class="dr-arr">→</span></a>
     <a href="#contact" class="drawer-row"><span class="dr-num">06</span><span class="dr-lbl">Executive Contact</span><span class="dr-arr">→</span></a>
@@ -58,7 +58,7 @@
 <p class="headline rise" style="animation-delay:.22s">I make MEP models buildable.</p>
 <p class="lede hero-scope">Clash-free MEP (HVAC, Plumbing, Firefighting &amp; Electrical) integrated with Architecture, RC Structure &amp; Steel &mdash; <strong>IFC-ready.</strong></p>
 <div class="proof rise" style="animation-delay:.54s"><div class="pstat"><b data-count="20" data-delay="550">20</b><i></i><span>Packages</span></div><div class="pstat"><b data-count="5" data-delay="730">5</b><i></i><span>Countries</span></div><div class="pstat"><b data-count="10" data-delay="910" id="heroToolCount">10</b><i></i><span>Add-ins &amp; Apps</span></div><div class="pstat"><b data-range="200-500" data-delay="1090">200–500</b><i></i><span>LOD Range</span></div></div>
-<div class="cta rise" style="animation-delay:.64s"><button class="btn" type="button" id="briefBtn">60-Second Brief</button><a class="btn ghost" href="#tools">Explore 10 Tools</a><a class="btn ghost" href="./assets/Ossama-Fahmy-Emam-CV.pdf" download>Download CV</a><button class="btn ghost" type="button" data-copy-email>Copy Email</button><a class="btn ghost" href="#contact">Contact</a><button class="btn ghost" type="button" id="tourBtn">Guided Tour</button></div>
+<div class="cta rise" style="animation-delay:.64s"><button class="btn" type="button" id="briefBtn">60-Second Brief</button><a class="btn ghost" href="#work">See the 20 Packages</a><a class="btn ghost" href="#tools">Explore 10 Tools</a><a class="btn ghost" href="./assets/Ossama-Fahmy-Emam-CV.pdf" download>Download CV</a><button class="btn ghost" type="button" data-copy-email>Copy Email</button><a class="btn ghost" href="#contact">Contact</a><button class="btn ghost" type="button" id="tourBtn">Guided Tour</button></div>
 </div>
 <figure class="portrait rise" style="animation-delay:.3s" aria-label="Ossama Fahmy Emam portrait"><div class="portrait-frame"><img id="heroPortrait" src="./assets/portrait.webp" alt="Ossama Fahmy Emam — Senior MEP BIM Coordinator" width="340" height="425" decoding="async" fetchpriority="high"></div></figure>
 </header>
@@ -71,12 +71,75 @@
     <div class="ceiling-head">
       <p class="eyebrow">The work, in one picture</p>
       <h2>One ceiling. Four systems.<br><em>Everything in its place.</em></h2>
-      <p>HVAC, chilled water, plumbing and firefighting — coordinated before they reach site.</p>
+      <p>Watch them clash with structure — then clear it. Coordinated before they reach site.</p>
     </div>
     <figure class="ceiling-stage">
-      <canvas id="ceilingCanvas" aria-label="Animated coordinated MEP ceiling: HVAC duct, chilled-water pipes, plumbing and firefighting lines running in clear parallel routes"></canvas>
+      <canvas id="ceilingCanvas" aria-label="Animated MEP ceiling: HVAC, chilled water, plumbing and firefighting first clash with structure, then reroute into clear clash-free routes. Tap to replay."></canvas>
       <figcaption><span class="sys hvac">HVAC</span><span class="sys chw">Chilled Water</span><span class="sys plumb">Plumbing</span><span class="sys fire">Firefighting</span><strong>Clash-free · IFC-ready</strong></figcaption>
     </figure>
+  </div>
+</section>
+
+<section id="work" class="section alt">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="eyebrow">The work — 20 packages</p>
+      <h2>20 Coordinated MEP Packages.</h2>
+      <p class="slogan">Mega-projects don't forgive. Neither do my models.</p>
+      <p class="lede">Clash-resolved, BEP-audited, and submittal-ready — LOD 200–500, ISO 19650.</p>
+      <p class="count-note">20 coordination &amp; PMC packages — 18 showcased here; AMAALA covers two zones.</p>
+    </div>
+    <p class="region-bar">
+      <span class="flag"><img width="28" height="20" loading="lazy" src="./assets/flags/saudi.png" alt="Saudi Arabia flag">KSA · 7 packages</span>
+      <span class="flag"><img width="28" height="20" loading="lazy" src="./assets/flags/egypt.png" alt="Egypt flag">Egypt · 9 packages</span>
+      <span class="flag"><img width="28" height="20" loading="lazy" src="./assets/flags/uae.png" alt="UAE flag">UAE · 2 packages</span>
+      <span class="flag"><img width="28" height="20" loading="lazy" src="./assets/flags/rwanda.png" alt="Rwanda flag">Rwanda · 1 package</span>
+      <span class="flag"><img width="28" height="20" loading="lazy" src="./assets/flags/usa.png" alt="USA flag">USA · 1 package (remote commercial)</span>
+    </p>
+    <div class="view-toggle" role="group" aria-label="Project view mode">
+      <button type="button" id="viewWall" aria-pressed="false">▶ Flowing Wall</button>
+      <button type="button" id="viewGrid" aria-pressed="true">Grid</button>
+      <button type="button" id="viewFlow" aria-pressed="false">3D Coverflow</button>
+      <button type="button" id="viewIndex" aria-pressed="false">Executive Index</button>
+      <span class="flow-nav" id="flowNav" hidden>
+        <button type="button" id="flowPrev" aria-label="Previous project">←</button>
+        <span id="flowCount" class="mono"></span>
+        <button type="button" id="flowNext" aria-label="Next project">→</button>
+      </span>
+    </div>
+    <div class="filters" id="filters" role="group" aria-label="Project filters">
+      <button type="button" data-filter="all" aria-pressed="true">All (18 cards · 20 packages)</button>
+      <button type="button" data-filter="giga" aria-pressed="false">Giga-Projects (4 cards)</button>
+      <button type="button" data-filter="industrial" aria-pressed="false">Industrial &amp; Aviation (7 cards)</button>
+      <button type="button" data-filter="commercial" aria-pressed="false">Commercial &amp; Landmarks (7 cards)</button>
+    </div>
+    <div class="archive-tools">
+      <input type="search" id="projSearch" placeholder="Search project, place or scope…" aria-label="Search projects">
+      <div class="country-filters" id="countryFilters" role="group" aria-label="Filter projects by country">
+        <button type="button" data-country="all" aria-pressed="true">All markets</button>
+        <button type="button" data-country="KSA" aria-pressed="false">KSA · 7</button>
+        <button type="button" data-country="Egypt" aria-pressed="false">Egypt · 9</button>
+        <button type="button" data-country="UAE" aria-pressed="false">UAE · 2</button>
+        <button type="button" data-country="Rwanda" aria-pressed="false">Rwanda · 1</button>
+      </div>
+      <p class="archive-count" id="archiveCount" aria-live="polite"></p>
+    </div>
+    <div class="flow-wall" id="flowWall" hidden aria-label="Projects flowing. Tap any project for details."></div>
+    <div class="grid-work" id="projectGrid" tabindex="0" aria-label="Projects. In coverflow mode use left and right arrow keys."></div>
+    <div class="index-wrap" id="projectIndexWrap" hidden>
+      <table class="index-table"><thead><tr><th>Package</th><th>Location</th><th>Sector</th><th>Scope</th></tr></thead><tbody id="projectIndexBody"></tbody></table>
+    </div>
+    <p class="nda-note">Model views and client registers remain confidential under NDA.</p>
+  </div>
+</section>
+
+
+
+
+
+<section id="lab" class="section lab-showcase">
+  <div class="wrap">
+    <div class="sec-head reveal"><p class="eyebrow">MEP Automation Lab</p><h2>How the clashes get cleared.</h2></div>
     <div class="lab-tabs" role="tablist" aria-label="MEP Automation Lab Tabs">
       <button type="button" class="lab-tab active" role="tab" aria-selected="true" data-lab="ribbon">01 · Revit MEP Ribbon</button>
       <button type="button" class="lab-tab" role="tab" aria-selected="false" data-lab="roi">02 · ROI Proof Ledger</button>
@@ -144,6 +207,7 @@
         </table>
       </div>
     </div>
+
   </div>
 </section>
 
@@ -161,63 +225,6 @@
     </div>
     <div class="tool-spotlight" id="toolSpotlight" aria-label="Flagship BIM Platforms"></div>
     <div class="grid-tools" id="toolGrid" data-tool-count="8" aria-label="Production Revit add-ins and desktop software"></div>
-  </div>
-</section>
-
-
-
-
-
-<section id="work" class="section alt">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <p class="eyebrow">The work — 20 packages</p>
-      <h2>20 Coordinated MEP Packages.</h2>
-      <p class="slogan">Mega-projects don't forgive. Neither do my models.</p>
-      <p class="lede">Clash-resolved, BEP-audited, and submittal-ready — LOD 200–500, ISO 19650.</p>
-      <p class="count-note">20 coordination &amp; PMC packages — 18 showcased here; AMAALA covers two zones.</p>
-    </div>
-    <p class="region-bar">
-      <span class="flag"><img width="28" height="20" loading="lazy" src="./assets/flags/saudi.png" alt="Saudi Arabia flag">KSA · 7 packages</span>
-      <span class="flag"><img width="28" height="20" loading="lazy" src="./assets/flags/egypt.png" alt="Egypt flag">Egypt · 9 packages</span>
-      <span class="flag"><img width="28" height="20" loading="lazy" src="./assets/flags/uae.png" alt="UAE flag">UAE · 2 packages</span>
-      <span class="flag"><img width="28" height="20" loading="lazy" src="./assets/flags/rwanda.png" alt="Rwanda flag">Rwanda · 1 package</span>
-      <span class="flag"><img width="28" height="20" loading="lazy" src="./assets/flags/usa.png" alt="USA flag">USA · 1 package (remote commercial)</span>
-    </p>
-    <div class="view-toggle" role="group" aria-label="Project view mode">
-      <button type="button" id="viewWall" aria-pressed="false">▶ Flowing Wall</button>
-      <button type="button" id="viewGrid" aria-pressed="true">Grid</button>
-      <button type="button" id="viewFlow" aria-pressed="false">3D Coverflow</button>
-      <button type="button" id="viewIndex" aria-pressed="false">Executive Index</button>
-      <span class="flow-nav" id="flowNav" hidden>
-        <button type="button" id="flowPrev" aria-label="Previous project">←</button>
-        <span id="flowCount" class="mono"></span>
-        <button type="button" id="flowNext" aria-label="Next project">→</button>
-      </span>
-    </div>
-    <div class="filters" id="filters" role="group" aria-label="Project filters">
-      <button type="button" data-filter="all" aria-pressed="true">All (18 cards · 20 packages)</button>
-      <button type="button" data-filter="giga" aria-pressed="false">Giga-Projects (4 cards)</button>
-      <button type="button" data-filter="industrial" aria-pressed="false">Industrial &amp; Aviation (7 cards)</button>
-      <button type="button" data-filter="commercial" aria-pressed="false">Commercial &amp; Landmarks (7 cards)</button>
-    </div>
-    <div class="archive-tools">
-      <input type="search" id="projSearch" placeholder="Search project, place or scope…" aria-label="Search projects">
-      <div class="country-filters" id="countryFilters" role="group" aria-label="Filter projects by country">
-        <button type="button" data-country="all" aria-pressed="true">All markets</button>
-        <button type="button" data-country="KSA" aria-pressed="false">KSA · 7</button>
-        <button type="button" data-country="Egypt" aria-pressed="false">Egypt · 9</button>
-        <button type="button" data-country="UAE" aria-pressed="false">UAE · 2</button>
-        <button type="button" data-country="Rwanda" aria-pressed="false">Rwanda · 1</button>
-      </div>
-      <p class="archive-count" id="archiveCount" aria-live="polite"></p>
-    </div>
-    <div class="flow-wall" id="flowWall" hidden aria-label="Projects flowing. Tap any project for details."></div>
-    <div class="grid-work" id="projectGrid" tabindex="0" aria-label="Projects. In coverflow mode use left and right arrow keys."></div>
-    <div class="index-wrap" id="projectIndexWrap" hidden>
-      <table class="index-table"><thead><tr><th>Package</th><th>Location</th><th>Sector</th><th>Scope</th></tr></thead><tbody id="projectIndexBody"></tbody></table>
-    </div>
-    <p class="nda-note">Model views and client registers remain confidential under NDA.</p>
   </div>
 </section>
 
@@ -363,7 +370,7 @@
     <div class="tb-grid">
       <div class="tb-cell tb-proj"><small>Project</small><strong>OSSAMA FAHMY EMAM · MEP BIM &amp; AUTOMATION</strong></div>
       <div class="tb-cell"><small>Drawn By</small><strong>O. F. Emam</strong></div>
-      <div class="tb-cell"><small>Revision</small><strong>v169 · IFC</strong></div>
+      <div class="tb-cell"><small>Revision</small><strong>v170 · IFC</strong></div>
       <div class="tb-cell"><small>Discipline</small><strong>MEP · C# Revit API</strong></div>
       <div class="tb-cell"><small>Standard</small><strong>ISO 19650 · LOD 200–500</strong></div>
     </div>
