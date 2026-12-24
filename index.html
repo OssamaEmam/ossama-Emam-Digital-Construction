@@ -27,7 +27,7 @@
 <a class="skip-link" href="#work">Skip to work</a>
 <nav aria-label="Primary"><a class="logo" href="#top" style="text-decoration:none">OSSAMA EMAM<b>.</b></a>
 <div class="navlinks nav-capsule" role="list">
-<a href="#engine" data-nav="engine"><span>MEP Lab</span></a>
+<a href="#engine" data-nav="engine"><span>3D Ceiling</span></a>
 <a href="#work" data-nav="work"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg><span>Work</span></a>
 <a href="#tools" data-nav="tools"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 3 7v10l9 5 9-5V7l-9-5Z"/><path d="m3 7 9 5 9-5M12 22V12"/></svg><span>Add-ins &amp; Apps</span></a>
 
@@ -38,7 +38,7 @@
 <div class="nav-right nav-controls"><button class="search-pill nav-pill-btn desktop-only" type="button" id="cmdkTrigger" aria-haspopup="dialog" aria-label="Search or quick jump"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span>Search</span><kbd>⌘K</kbd></button><button class="iconbtn nav-pill-btn desktop-only" id="motionToggle" type="button" aria-pressed="false" aria-label="Pause or resume motion" title="Pause or resume animations"><svg class="ico-pause" width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="4" width="4" height="16" rx="1"/><rect x="14" y="4" width="4" height="16" rx="1"/></svg><span class="lbl">Motion</span></button><button class="iconbtn nav-pill-btn" id="themeToggle" type="button" aria-label="Switch color theme" aria-pressed="false" title="Switch color theme"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg><span class="lbl" id="themeToggleLbl">Day</span></button><button class="iconbtn nav-pill-btn burger" id="burger" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="drawer"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button></div></nav>
 <div class="drawer" id="drawer" hidden role="region" aria-label="Mobile Navigation">
   <div class="drawer-list">
-    <a href="#engine" class="drawer-row"><span class="dr-num">01</span><span class="dr-lbl">MEP Automation Lab</span><span class="dr-arr">→</span></a>
+    <a href="#engine" class="drawer-row"><span class="dr-num">01</span><span class="dr-lbl">Clash-Free 3D Ceiling</span><span class="dr-arr">→</span></a>
     <a href="#work" class="drawer-row"><span class="dr-num">02</span><span class="dr-lbl">20 Coordinated Packages</span><span class="dr-arr">→</span></a>
     <a href="#tools" class="drawer-row"><span class="dr-num">03</span><span class="dr-lbl">10 Add-ins &amp; Apps</span><span class="dr-arr">→</span></a>
     <a href="#map" class="drawer-row"><span class="dr-num">04</span><span class="dr-lbl">5 Global Markets</span><span class="dr-arr">→</span></a>
@@ -77,6 +77,39 @@
       <canvas id="ceilingCanvas" aria-label="Realistic 3D MEP ceiling: HVAC, chilled water, plumbing and firefighting first clash with structure, then reroute into clear clash-free routes. Tap to replay."></canvas>
       <figcaption><span class="sys hvac">HVAC</span><span class="sys chw">Chilled Water</span><span class="sys plumb">Plumbing</span><span class="sys fire">Firefighting</span><strong>Clash-free · IFC-ready</strong></figcaption>
     </figure>
+    <div class="orb-rail" id="orbRail" aria-label="Coordination progress: the orb narrates the ceiling scene above">
+      <svg class="orb-svg" viewBox="0 0 1000 160" role="img" aria-label="A coordination orb swallows the federated model, stretches along the run while clashes resolve, then reforms clash-free, in sync with the ceiling scene.">
+        <defs>
+          <linearGradient id="orbGrad" gradientUnits="userSpaceOnUse" x1="90" y1="0" x2="910" y2="0">
+            <stop offset="0" stop-color="#0d4a5c"/><stop offset=".55" stop-color="#12808a"/><stop offset="1" stop-color="#ff7a2f"/>
+          </linearGradient>
+          <filter id="orbGoo" x="-20%" y="-60%" width="140%" height="220%">
+            <feGaussianBlur in="SourceGraphic" stdDeviation="8" result="blur"/>
+            <feColorMatrix in="blur" mode="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 22 -10"/>
+          </filter>
+        </defs>
+        <path class="orb-duct" d="M110 88 H560 Q625 88 625 62 Q625 48 665 48 H890"/>
+        <path class="orb-duct-line" d="M110 88 H560 Q625 88 625 62 Q625 48 665 48 H890"/>
+        <path id="orbTrack" d="M110 88 H560 Q625 88 625 62 Q625 48 665 48 H890" fill="none" stroke="none"/>
+        <circle id="orbClashRing" cx="110" cy="84" r="52" fill="none" stroke="#fb7185" stroke-width="3" opacity="0"/>
+        <g id="orbGooGroup" filter="url(#orbGoo)" fill="url(#orbGrad)"></g>
+        <ellipse id="orbShine" cx="92" cy="66" rx="17" ry="10" fill="#ffffff" opacity=".38"/>
+        <path id="orbCheck" d="M872 36 l13 13 l24 -27" fill="none" stroke="#fff7ee" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" opacity="0"/>
+      </svg>
+      <div class="orb-file" id="orbFile" role="button" tabindex="0" aria-label="Federated model file. Activate to replay coordination.">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2h8l5 5v15H6z"/><path d="M14 2v5h5"/></svg>
+        <span><b>FEDERATED MODEL</b><small>.ifc</small></span>
+      </div>
+      <div class="orb-count" id="orbCount" aria-hidden="true">0%</div>
+      <div class="orb-chip" data-chip="0"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="7" width="20" height="10" rx="1"/><path d="M8 7v10M16 7v10"/></svg><span>HVAC</span></div>
+      <div class="orb-chip" data-chip="1"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="3"/></svg><span>CHW</span></div>
+      <div class="orb-chip" data-chip="2"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4v9a5 5 0 0 0 5 5h11"/><path d="M4 9h5M15 18v-5"/></svg><span>PLUMB</span></div>
+      <div class="orb-chip" data-chip="3"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v5M5 12a7 7 0 0 1 14 0z"/><path d="M6 17l-1 3M12 18v3M18 17l1 3"/></svg><span>FIRE</span></div>
+      <div class="orb-steps" aria-live="polite">
+        <span data-step="0">Federating models</span><span data-step="1">Clash detection</span><span data-step="2">Resolving</span><span data-step="3">Clash-free</span>
+        <button class="orb-replay" type="button" id="orbRun">↻ Replay</button>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -90,124 +123,33 @@
       <p class="count-note">20 coordination &amp; PMC packages — 18 showcased here; AMAALA covers two zones.</p>
     </div>
     <p class="region-bar">
-      <span class="flag"><img width="28" height="20" loading="lazy" src="./assets/flags/saudi.png" alt="Saudi Arabia flag">KSA · 7 packages</span>
-      <span class="flag"><img width="28" height="20" loading="lazy" src="./assets/flags/egypt.png" alt="Egypt flag">Egypt · 9 packages</span>
-      <span class="flag"><img width="28" height="20" loading="lazy" src="./assets/flags/uae.png" alt="UAE flag">UAE · 2 packages</span>
-      <span class="flag"><img width="28" height="20" loading="lazy" src="./assets/flags/rwanda.png" alt="Rwanda flag">Rwanda · 1 package</span>
-      <span class="flag"><img width="28" height="20" loading="lazy" src="./assets/flags/usa.png" alt="USA flag">USA · 1 package (remote commercial)</span>
+      <span class="flag"><img width="28" height="20" loading="lazy" src="./assets/flags/saudi.png" alt="Saudi Arabia flag">KSA · 7</span>
+      <span class="flag"><img width="28" height="20" loading="lazy" src="./assets/flags/egypt.png" alt="Egypt flag">Egypt · 9</span>
+      <span class="flag"><img width="28" height="20" loading="lazy" src="./assets/flags/uae.png" alt="UAE flag">UAE · 2</span>
+      <span class="flag"><img width="28" height="20" loading="lazy" src="./assets/flags/rwanda.png" alt="Rwanda flag">Rwanda · 1</span>
+      <span class="flag"><img width="28" height="20" loading="lazy" src="./assets/flags/usa.png" alt="USA flag">USA · 1 remote</span>
     </p>
-    <div class="view-toggle" role="group" aria-label="Project view mode">
-      <button type="button" id="viewWall" aria-pressed="false">▶ Flowing Wall</button>
-      <button type="button" id="viewGrid" aria-pressed="true">Grid</button>
-      <button type="button" id="viewFlow" aria-pressed="false">3D Coverflow</button>
-      <button type="button" id="viewIndex" aria-pressed="false">Executive Index</button>
-      <span class="flow-nav" id="flowNav" hidden>
-        <button type="button" id="flowPrev" aria-label="Previous project">←</button>
-        <span id="flowCount" class="mono"></span>
-        <button type="button" id="flowNext" aria-label="Next project">→</button>
-      </span>
-    </div>
-    <div class="filters" id="filters" role="group" aria-label="Project filters">
-      <button type="button" data-filter="all" aria-pressed="true">All (18 cards · 20 packages)</button>
-      <button type="button" data-filter="giga" aria-pressed="false">Giga-Projects (4 cards)</button>
-      <button type="button" data-filter="industrial" aria-pressed="false">Industrial &amp; Aviation (7 cards)</button>
-      <button type="button" data-filter="commercial" aria-pressed="false">Commercial &amp; Landmarks (7 cards)</button>
-    </div>
-    <div class="archive-tools">
-      <input type="search" id="projSearch" placeholder="Search project, place or scope…" aria-label="Search projects">
-      <div class="country-filters" id="countryFilters" role="group" aria-label="Filter projects by country">
-        <button type="button" data-country="all" aria-pressed="true">All markets</button>
-        <button type="button" data-country="KSA" aria-pressed="false">KSA · 7</button>
-        <button type="button" data-country="Egypt" aria-pressed="false">Egypt · 9</button>
-        <button type="button" data-country="UAE" aria-pressed="false">UAE · 2</button>
-        <button type="button" data-country="Rwanda" aria-pressed="false">Rwanda · 1</button>
+    <div class="proj-controls">
+      <div class="filters" id="filters" role="group" aria-label="Project filters">
+        <button type="button" data-filter="all" aria-pressed="true">All · 18 cards / 20 packages</button>
+        <button type="button" data-filter="giga" aria-pressed="false">Giga · 4</button>
+        <button type="button" data-filter="industrial" aria-pressed="false">Industrial &amp; Aviation · 7</button>
+        <button type="button" data-filter="commercial" aria-pressed="false">Commercial &amp; Landmarks · 7</button>
       </div>
-      <p class="archive-count" id="archiveCount" aria-live="polite"></p>
+      <div class="archive-tools">
+        <input type="search" id="projSearch" placeholder="Search…" aria-label="Search project, place or scope">
+        <div class="country-filters" id="countryFilters" role="group" aria-label="Filter projects by country">
+          <button type="button" data-country="all" aria-pressed="true">All markets</button>
+          <button type="button" data-country="KSA" aria-pressed="false">KSA · 7</button>
+          <button type="button" data-country="Egypt" aria-pressed="false">Egypt · 9</button>
+          <button type="button" data-country="UAE" aria-pressed="false">UAE · 2</button>
+          <button type="button" data-country="Rwanda" aria-pressed="false">Rwanda · 1</button>
+        </div>
+      </div>
     </div>
-    <div class="flow-wall" id="flowWall" hidden aria-label="Projects flowing. Tap any project for details."></div>
-    <div class="grid-work" id="projectGrid" tabindex="0" aria-label="Projects. In coverflow mode use left and right arrow keys."></div>
-    <div class="index-wrap" id="projectIndexWrap" hidden>
-      <table class="index-table"><thead><tr><th>Package</th><th>Location</th><th>Sector</th><th>Scope</th></tr></thead><tbody id="projectIndexBody"></tbody></table>
-    </div>
+    <div class="proj-river" id="projectGrid" aria-label="Projects flowing in two living lanes. Drag sideways to scrub, tap any project for details."></div>
+    <div class="river-meta"><p class="archive-count" id="archiveCount" aria-live="polite"></p><p class="river-hint" aria-hidden="true">Drag sideways · tap a project to open it</p></div>
     <p class="nda-note">Model views and client registers remain confidential under NDA.</p>
-  </div>
-</section>
-
-
-
-
-
-<section id="lab" class="section lab-showcase">
-  <div class="wrap">
-    <div class="sec-head reveal"><p class="eyebrow">MEP Automation Lab</p><h2>How the clashes get cleared.</h2></div>
-    <div class="lab-tabs" role="tablist" aria-label="MEP Automation Lab Tabs">
-      <button type="button" class="lab-tab active" role="tab" aria-selected="true" data-lab="ribbon">01 · Revit MEP Ribbon</button>
-      <button type="button" class="lab-tab" role="tab" aria-selected="false" data-lab="roi">02 · ROI Proof Ledger</button>
-      <button type="button" class="lab-tab" role="tab" aria-selected="false" data-lab="cde">03 · ISO 19650 CDE Gate</button>
-    </div>
-    <div class="lab-panel active" id="lab-ribbon" role="tabpanel">
-      <div class="ribbon-shell">
-        <div class="ribbon-tabs" role="tablist">
-          <button type="button" class="rib-tab active" role="tab" aria-selected="true" data-ribtab="coord">Coordination</button>
-          <button type="button" class="rib-tab" role="tab" aria-selected="false" data-ribtab="sizing">Sizing &amp; QA/QC</button>
-          <button type="button" class="rib-tab" role="tab" aria-selected="false" data-ribtab="sheets">Sheets &amp; Export</button>
-        </div>
-        <div class="ribbon-cmds" id="ribbonCmds"></div>
-        <div class="ribbon-grid">
-          <div class="ribbon-canvas-box"><canvas id="ribbonCanvas" aria-label="Live Revit command preview"></canvas></div>
-          <div class="ribbon-info">
-            <div class="eyebrow" id="ribTag">REVIT 2021–2027 · C# API</div>
-            <h3 id="ribTitle">Connected 45° Clash Rerouter</h3>
-            <p id="ribDesc"></p>
-            <div class="ribbon-badges">
-              <span class="tool-badge" id="ribRoi">Days → ~10 min/floor</span>
-              <span class="kind-pill" id="ribStd">ASHRAE / SMACNA</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <div class="lab-panel" id="lab-roi" role="tabpanel">
-      <div class="roi-grid">
-        <div>
-          <h3>MEP Coordination Time-Savings Estimator</h3>
-          <p class="lab-meta">Explicit baseline: 14 min manual clash fix vs. 1.5 min C# automated fix + QA review; 45 min manual A1 sheet setup vs. 4 min batch creation.</p>
-          <label class="roi-slider"><span>Project Floors <strong id="valFloors">12</strong></span><input type="range" id="inFloors" min="2" max="40" value="12"></label>
-          <label class="roi-slider"><span>MEP Clashes / Floor <strong id="valClashes">45</strong></span><input type="range" id="inClashes" min="10" max="150" value="45"></label>
-          <label class="roi-slider"><span>A1 Sheets / Floor <strong id="valSheets">8</strong></span><input type="range" id="inSheets" min="2" max="20" value="8"></label>
-        </div>
-        <div class="roi-outputs">
-          <div class="roi-kpi"><span>Manual Baseline</span><strong id="outManual">198 hrs</strong></div>
-          <div class="roi-kpi"><span>With C# Automation</span><strong id="outAuto">20 hrs</strong></div>
-          <div class="roi-kpi accent"><span>Net Hours Saved</span><strong id="outSaved">178 hrs</strong></div>
-          <div class="roi-kpi"><span>Engineer Weeks Freed</span><strong id="outWeeks">4.5 wks</strong></div>
-        </div>
-      </div>
-    </div>
-
-    <div class="lab-panel" id="lab-cde" role="tabpanel">
-      <div class="cde-steps" id="cdeSteps">
-        <button type="button" class="cde-step active" data-cde="0">01 · WIP (S0)<small>Discipline Authoring</small></button>
-        <button type="button" class="cde-step" data-cde="1">02 · SHARED (S1–S4)<small>Cross-Trade Clashes</small></button>
-        <button type="button" class="cde-step" data-cde="2">03 · PUBLISHED (A1)<small>IFC / Construction</small></button>
-        <button type="button" class="cde-step" data-cde="3">04 · ARCHIVED (CR)<small>COBie &amp; As-Built</small></button>
-      </div>
-      <div class="cde-detail" id="cdeDetail"></div>
-      <div class="proof-table-wrap">
-        <table class="proof-table">
-          <thead>
-            <tr><th>Governance Gate (NDA-Sanitized)</th><th>Engineering Baseline</th><th>Automated QA/QC Check</th><th>Deliverable</th></tr>
-          </thead>
-          <tbody>
-            <tr><td>Clash &amp; Clearance</td><td>120mm clear of insulation &amp; hangers</td><td>Priority routing + hard/soft clash matrix</td><td>Zero-critical Navisworks XML &amp; CRS</td></tr>
-            <tr><td>Hydraulic &amp; Sizing</td><td>ASHRAE / SMACNA / NFPA 13 / IPC</td><td>Equal-friction velocity &amp; 1%–2% slope audit</td><td>Balanced Revit systems &amp; zero open ends</td></tr>
-            <tr><td>Information Exchange</td><td>ISO 19650 / BS EN 17412-1 / EIR-BEP</td><td>Parameter regex &amp; LOIN completeness check</td><td>MIDP/TIDP compliant IFC &amp; COBie</td></tr>
-          </tbody>
-        </table>
-      </div>
-    </div>
-
   </div>
 </section>
 
@@ -219,9 +161,9 @@
       <p class="lede">From a 21-command multi-version Revit platform (.NET 4.8 / 8 / 10) to standalone OpenCV drawing comparers, ASHRAE duct sizers, and cross-CAD utilities. Filter by type or flip any card for architecture.</p>
     </div>
     <div class="filters tool-filters" id="toolFilters" role="group" aria-label="Filter Revit add-ins and standalone software">
-      <button type="button" data-tool-filter="all" aria-pressed="true">All Tools (10)</button>
-      <button type="button" data-tool-filter="addin" aria-pressed="false">Revit Add-Ins (8)</button>
-      <button type="button" data-tool-filter="software" aria-pressed="false">Standalone Desktop Software (2)</button>
+      <button type="button" data-tool-filter="all" aria-pressed="true">All · 10</button>
+      <button type="button" data-tool-filter="addin" aria-pressed="false">Revit Add-ins · 8</button>
+      <button type="button" data-tool-filter="software" aria-pressed="false">Standalone Software · 2</button>
     </div>
     <div class="tool-spotlight" id="toolSpotlight" aria-label="Flagship BIM Platforms"></div>
     <div class="grid-tools" id="toolGrid" data-tool-count="8" aria-label="Production Revit add-ins and desktop software"></div>
@@ -370,7 +312,7 @@
     <div class="tb-grid">
       <div class="tb-cell tb-proj"><small>Project</small><strong>OSSAMA FAHMY EMAM · MEP BIM &amp; AUTOMATION</strong></div>
       <div class="tb-cell"><small>Drawn By</small><strong>O. F. Emam</strong></div>
-      <div class="tb-cell"><small>Revision</small><strong>v171 · IFC</strong></div>
+      <div class="tb-cell"><small>Revision</small><strong>v172 · IFC</strong></div>
       <div class="tb-cell"><small>Discipline</small><strong>MEP · C# Revit API</strong></div>
       <div class="tb-cell"><small>Standard</small><strong>ISO 19650 · LOD 200–500</strong></div>
     </div>
@@ -444,7 +386,9 @@
 <div class="stickybar"><a href="assets/Ossama-Fahmy-Emam-CV.pdf" download>CV</a><a href="mailto:ossama.fahmy.emam@gmail.com">Email</a><a href="https://linkedin.com/in/ossama-emam-306a9613b">LinkedIn</a></div>
 <script src="./gotham-bim-live.js" defer></script>
 <script src="./addins-3d.js" defer></script>
-<script src="./mep-lab.js" defer></script>
+<script src="./ceiling.js" defer></script>
+<script src="./orb.js" defer></script>
 <script src="./app.js" defer></script>
+<script src="./showcase.js" defer></script>
 </body>
 </html>
