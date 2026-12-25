@@ -1,467 +1,192 @@
 <!DOCTYPE html>
-
-<html lang="en" data-theme="signature">
+<html lang="en" data-theme="paper">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ossama Fahmy Emam — Senior BIM Coordinator · BIM Developer · Automation Specialist</title>
-<meta name="description" content="Senior BIM Coordinator, BIM Developer, and Automation Specialist. 20 MEP coordination &amp; PMC packages across 5 countries, LOD 200–500, ISO 19650, C# .NET Revit API add-ins &amp; standalone .NET 8 / OpenCV BIM software.">
-<meta property="og:type" content="website">
-<meta property="og:title" content="Ossama Fahmy Emam — Senior BIM Coordinator · BIM Developer · Automation Specialist">
-<meta property="og:description" content="20 MEP packages · 5 countries · 10 production Revit add-ins &amp; standalone BIM apps (up to ~40% manual QA/QC cut on High-Speed Rail template audits).">
-<meta property="og:image" content="https://ossamaemam.github.io/ossama-Emam-Digital-Construction/assets/og-share-card.png">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://ossamaemam.github.io/ossama-Emam-Digital-Construction/assets/og-share-card.png">
-<meta property="og:url" content="https://ossamaemam.github.io/ossama-Emam-Digital-Construction/">
-<link rel="canonical" href="https://ossamaemam.github.io/ossama-Emam-Digital-Construction/">
-<meta name="theme-color" content="#f6efe3">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Ossama Fahmy Emam","jobTitle":"Senior BIM Coordinator, BIM Developer, and Automation Specialist","email":"mailto:ossama.fahmy.emam@gmail.com","url":"https://ossamaemam.github.io/ossama-Emam-Digital-Construction/","sameAs":["https://linkedin.com/in/ossama-emam-306a9613b"],"alumniOf":{"@type":"CollegeOrUniversity","name":"Ain Shams University"},"knowsAbout":["MEP BIM Coordination","Revit API","C# .NET","WPF MVVM","OpenCV","ISO 19650","Clash Detection","Navisworks"]}</script>
-<link rel="preload" href="./assets/fonts/anton.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="./assets/fonts/manrope-var.woff2" as="font" type="font/woff2" crossorigin><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23171411'/%3E%3Ctext x='15' y='22' font-family='monospace' font-weight='700' font-size='16' fill='%23f5f1e8' text-anchor='middle'%3EO%3C/text%3E%3Ccircle cx='25' cy='24' r='3' fill='%23c2491d'/%3E%3C/svg%3E">
-<script defer src="./assets/vendor/three.min.js"></script>
-
-
-
-<link rel="stylesheet" href="./styles.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ossama Fahmy Emam — Senior MEP BIM Coordinator &amp; Revit API Developer</title>
+  <meta name="description" content="Senior MEP BIM Coordinator &amp; C# .NET Revit API Developer. 20 MEP coordination &amp; PMC review packages across 5 countries, LOD 200–500, ISO 19650, and 10 Revit add-ins &amp; BIM apps." />
+  <meta property="og:title" content="Ossama Fahmy Emam — MEP BIM Coordinator &amp; Revit API Developer" />
+  <meta property="og:description" content="20 MEP packages · 5 countries · 10 production Revit add-ins &amp; BIM apps." />
+  <meta property="og:image" content="https://ossamaemam.github.io/ossama-Emam-Digital-Construction/assets/og-share-card.png" />
+  <link rel="canonical" href="https://ossamaemam.github.io/ossama-Emam-Digital-Construction/" />
+  <link rel="preload" href="./assets/portrait.webp" as="image" fetchpriority="high" />
+  <link rel="stylesheet" href="./styles.css" />
+  <link rel="stylesheet" href="./revit-studio.css" />
 </head>
 <body>
-<a class="skip-link" href="#work">Skip to work</a>
-<nav aria-label="Primary"><a class="logo" href="#top" style="text-decoration:none">OSSAMA EMAM<b>.</b></a>
-<div class="navlinks nav-capsule" role="list">
-<a href="#engine" data-nav="engine"><span>3D Ceiling</span></a>
-<a href="#work" data-nav="work"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg><span>Work</span></a>
-<a href="#tools" data-nav="tools"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 3 7v10l9 5 9-5V7l-9-5Z"/><path d="m3 7 9 5 9-5M12 22V12"/></svg><span>Add-ins &amp; Apps</span></a>
-
-<a href="#map" data-nav="map"><span>5 Markets</span></a>
-<a href="#journey" data-nav="journey"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg><span>Career</span></a>
-<a href="#contact" data-nav="contact"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 2 11 13"/><path d="m22 2-7 20-4-9-9-4 20-7Z"/></svg><span>Contact</span></a>
-</div>
-<div class="nav-right nav-controls"><button class="search-pill nav-pill-btn desktop-only" type="button" id="cmdkTrigger" aria-haspopup="dialog" aria-label="Search or quick jump"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span>Search</span><kbd>⌘K</kbd></button><button class="iconbtn nav-pill-btn desktop-only" id="motionToggle" type="button" aria-pressed="false" aria-label="Pause or resume motion" title="Pause or resume animations"><svg class="ico-pause" width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="4" width="4" height="16" rx="1"/><rect x="14" y="4" width="4" height="16" rx="1"/></svg><span class="lbl">Motion</span></button><button class="iconbtn nav-pill-btn" id="themeToggle" type="button" aria-label="Switch color theme" aria-pressed="false" title="Switch color theme"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg><span class="lbl" id="themeToggleLbl">Day</span></button><button class="iconbtn nav-pill-btn burger" id="burger" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="drawer"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button></div></nav>
-<div class="drawer" id="drawer" hidden role="region" aria-label="Mobile Navigation">
-  <div class="drawer-list">
-    <a href="#engine" class="drawer-row"><span class="dr-num">01</span><span class="dr-lbl">Clash-Free 3D Ceiling</span><span class="dr-arr">→</span></a>
-    <a href="#work" class="drawer-row"><span class="dr-num">02</span><span class="dr-lbl">20 Coordinated Packages</span><span class="dr-arr">→</span></a>
-    <a href="#tools" class="drawer-row"><span class="dr-num">03</span><span class="dr-lbl">10 Add-ins &amp; Apps</span><span class="dr-arr">→</span></a>
-    <a href="#map" class="drawer-row"><span class="dr-num">04</span><span class="dr-lbl">5 Global Markets</span><span class="dr-arr">→</span></a>
-    <a href="#journey" class="drawer-row"><span class="dr-num">05</span><span class="dr-lbl">Career Elevation &amp; Stack</span><span class="dr-arr">→</span></a>
-    <a href="#contact" class="drawer-row"><span class="dr-num">06</span><span class="dr-lbl">Executive Contact</span><span class="dr-arr">→</span></a>
-  </div>
-  <div class="drawer-utils">
-    <button type="button" class="btn-chip primary" id="drawerBriefBtn">60-Second Brief</button>
-    <button type="button" class="btn-chip" id="drawerCmdBtn">⌘K Search</button>
-    <button type="button" class="btn-chip" id="drawerMotionBtn" aria-pressed="false">Pause Motion</button>
-  </div>
-</div>
-
-<header class="hero" id="top">
-<div class="hero-depth-type" aria-hidden="true"><span>MEP</span><span>BIM</span><span>C#</span></div>
-<div class="hero-copy">
-<div class="role rise"><span>Senior BIM Coordinator</span><span class="role-cs"><b>C#</b> BIM Developer <em>&amp; Automation Specialist</em></span></div>
-<h1 class="rise" style="animation-delay:.1s">Ossama <em>Fahmy</em> Emam<span class="dot">.</span></h1>
-<p class="headline rise" style="animation-delay:.22s">I make MEP models buildable.</p>
-<p class="lede hero-scope">Clash-free MEP (HVAC, Plumbing, Firefighting &amp; Electrical) integrated with Architecture, RC Structure &amp; Steel &mdash; <strong>IFC-ready.</strong></p>
-<div class="proof rise" style="animation-delay:.54s"><div class="pstat"><b data-count="20" data-delay="550">20</b><i></i><span>Packages</span></div><div class="pstat"><b data-count="5" data-delay="730">5</b><i></i><span>Countries</span></div><div class="pstat"><b data-count="10" data-delay="910" id="heroToolCount">10</b><i></i><span>Add-ins &amp; Apps</span></div><div class="pstat"><b data-range="200-500" data-delay="1090">200–500</b><i></i><span>LOD Range</span></div></div>
-<div class="cta rise" style="animation-delay:.64s"><button class="btn primary" type="button" id="briefBtn">60-Second Brief</button><a class="btn ghost" href="./assets/Ossama-Fahmy-Emam-CV.pdf" download>Download CV</a><a class="btn ghost" href="#work">20 Packages</a></div>
-<div class="hero-util rise" style="animation-delay:.72s"><button type="button" class="util-link" data-copy-email>Copy Email</button><span aria-hidden="true">·</span><button type="button" class="util-link" id="tourBtn">Guided Tour</button><span aria-hidden="true">·</span><a class="util-link" href="#tools">10 Add-ins &amp; Apps</a></div>
-</div>
-<figure class="portrait rise" style="animation-delay:.3s" aria-label="Ossama Fahmy Emam portrait"><div class="portrait-frame"><img id="heroPortrait" src="./assets/portrait.webp" alt="Ossama Fahmy Emam — Senior MEP BIM Coordinator" width="340" height="425" decoding="async" fetchpriority="high"></div></figure>
-</header>
-
-<main id="main">
-<div class="marquee" aria-hidden="true"><div id="mq"></div></div>
-
-<section id="engine" class="section ceiling-showcase scrolly" data-chapter="0">
-  <div class="scrolly-track" id="scrollyTrack">
-  <div class="scrolly-pin">
-    <div class="scrolly-bg" aria-hidden="true"><i class="bg-ch bg-ch1"></i><i class="bg-ch bg-ch2"></i><i class="bg-ch bg-ch3"></i></div>
-    <div class="scrolly-props" aria-hidden="true">
-      <span class="prop prop-l" data-prop="0">HVAC</span><span class="prop prop-r" data-prop="0">CHW</span>
-      <span class="prop prop-l clash-prop" data-prop="1">&#10005; CLASH</span><span class="prop prop-r clash-prop" data-prop="1">CLASH &#10005;</span>
-      <span class="prop prop-l" data-prop="2">45&deg; OFFSET</span><span class="prop prop-r" data-prop="2">REROUTE &#8599;</span>
-      <span class="prop prop-l ok-prop" data-prop="3">&#10003; CLEAR</span><span class="prop prop-r ok-prop" data-prop="3">IFC-READY</span>
+  <header class="mast" aria-label="Primary navigation">
+    <a href="#hero" class="brand"><span class="brand-dot" aria-hidden="true"></span><span>OSSAMA EMAM</span></a>
+    <nav class="mast-nav" aria-label="Sections">
+      <a href="#studio">3D Revit Studio</a>
+      <a href="#work">Projects</a>
+      <a href="#career">Career</a>
+      <a href="#stack">Stack</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="mast-actions">
+      <button type="button" class="pill-btn" id="themeToggle">Carbon Mode</button>
+      <a class="pill-btn primary" href="./assets/Ossama-Fahmy-Emam-CV.pdf" target="_blank" rel="noopener">CV PDF</a>
     </div>
-  <div class="wrap scrolly-wrap">
-    <div class="ceiling-head scrolly-head">
-      <p class="eyebrow">The work, in one picture — scroll to coordinate</p>
-      <div class="chapter-titles" aria-live="polite">
-        <h2 data-title="0">Four models.<br><em>One ceiling.</em></h2>
-        <h2 data-title="1">Then reality hits.<br><em>Clashes.</em></h2>
-        <h2 data-title="2">You scroll.<br><em>Systems reroute.</em></h2>
-        <h2 data-title="3">Clash-free.<br><em>Everything in its place.</em></h2>
-      </div>
-      <div class="chapter-subs"><p class="chapter-sub" data-sub="0">HVAC, chilled water, plumbing and firefighting federate over real structure.</p>
-      <p class="chapter-sub" data-sub="1">Ducts and pipes meet beams. On site, that is rework. In the model, it is a decision.</p>
-      <p class="chapter-sub" data-sub="2">Each system offsets clear of structure — coordinated before it reaches site.</p>
-      <p class="chapter-sub" data-sub="3">Clear routes, checked in the model. Keep scrolling — the packages are next.</p></div>
-    </div>
-    <figure class="ceiling-stage">
-      <div class="scrolly-hud" id="scrollyHud" aria-live="polite">
-        <span class="hud-pill hud-state" id="hudState">FEDERATED</span>
-      </div>
-      <svg class="scrolly-leaders" viewBox="0 0 980 340" aria-hidden="true">
-        <g class="leader-group" data-leader="0">
-          <path class="leader-line" d="M235 138 L148 80 L34 80"/>
-          <circle class="leader-dot" cx="235" cy="138" r="4"/>
-          <text class="leader-txt" x="34" y="70">ASHRAE SUPPLY DUCT</text>
-          <path class="leader-line" d="M745 168 L830 98 L946 98"/>
-          <circle class="leader-dot" cx="745" cy="168" r="4"/>
-          <text class="leader-txt" x="946" y="88" text-anchor="end">CHW RISER FEED</text>
-        </g>
-        <g class="leader-group leader-clash" data-leader="1">
-          <path class="leader-line" d="M440 152 L352 72 L150 72"/>
-          <circle class="leader-dot" cx="440" cy="152" r="5"/>
-          <text class="leader-txt" x="150" y="62">✕ HARD CLASH · BEAM ZONE</text>
-          <path class="leader-line" d="M615 198 L708 268 L946 268"/>
-          <circle class="leader-dot" cx="615" cy="198" r="5"/>
-          <text class="leader-txt" x="946" y="258" text-anchor="end">STRUCTURE INTERFERENCE</text>
-        </g>
-        <g class="leader-group leader-resolve" data-leader="2">
-          <path class="leader-line" d="M475 130 L380 68 L138 68"/>
-          <circle class="leader-dot" cx="475" cy="130" r="4.5"/>
-          <text class="leader-txt" x="138" y="58">C# AUTO-OFFSET</text>
-          <path class="leader-line" d="M665 182 L765 256 L946 256"/>
-          <circle class="leader-dot" cx="665" cy="182" r="4.5"/>
-          <text class="leader-txt" x="946" y="246" text-anchor="end">INSULATION CLEAR</text>
-        </g>
-        <g class="leader-group leader-ok" data-leader="3">
-          <path class="leader-line" d="M310 142 L215 74 L34 74"/>
-          <circle class="leader-dot" cx="310" cy="142" r="4.5"/>
-          <text class="leader-txt" x="34" y="64">✓ CLASH-FREE · ISO 19650</text>
-          <path class="leader-line" d="M720 156 L810 88 L946 88"/>
-          <circle class="leader-dot" cx="720" cy="156" r="4.5"/>
-          <text class="leader-txt" x="946" y="78" text-anchor="end">IFC-READY SIGN-OFF</text>
-        </g>
-      </svg>
-      <canvas id="ceilingCanvas" aria-label="Realistic 3D MEP ceiling: HVAC, chilled water, plumbing and firefighting first clash with structure, then reroute into clear clash-free routes. Scroll to resolve the clashes; tap to replay from the start."></canvas>
-      <figcaption><span class="sys hvac">HVAC</span><span class="sys chw">Chilled Water</span><span class="sys plumb">Plumbing</span><span class="sys fire">Firefighting</span><strong>Clash-free · IFC-ready</strong></figcaption>
-    </figure>
-    <div class="orb-rail" id="orbRail" aria-label="Coordination progress: the orb narrates the ceiling scene above">
-      <svg class="orb-svg" viewBox="0 0 1000 160" role="img" aria-label="A coordination orb swallows the federated model, stretches along the run while clashes resolve, then reforms clash-free, in sync with the ceiling scene.">
-        <defs>
-          <linearGradient id="orbGrad" gradientUnits="userSpaceOnUse" x1="90" y1="0" x2="910" y2="0">
-            <stop offset="0" stop-color="#0d4a5c"/><stop offset=".55" stop-color="#12808a"/><stop offset="1" stop-color="#ff7a2f"/>
-          </linearGradient>
-          <filter id="orbGoo" x="-20%" y="-60%" width="140%" height="220%">
-            <feGaussianBlur in="SourceGraphic" stdDeviation="8" result="blur"/>
-            <feColorMatrix in="blur" mode="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 22 -10"/>
-          </filter>
-        </defs>
-        <path class="orb-duct" d="M110 88 H560 Q625 88 625 62 Q625 48 665 48 H890"/>
-        <path class="orb-duct-line" d="M110 88 H560 Q625 88 625 62 Q625 48 665 48 H890"/>
-        <path id="orbTrack" d="M110 88 H560 Q625 88 625 62 Q625 48 665 48 H890" fill="none" stroke="none"/>
-        <circle id="orbClashRing" cx="110" cy="84" r="52" fill="none" stroke="#fb7185" stroke-width="3" opacity="0"/>
-        <g id="orbGooGroup" filter="url(#orbGoo)" fill="url(#orbGrad)"></g>
-        <ellipse id="orbShine" cx="92" cy="66" rx="17" ry="10" fill="#ffffff" opacity=".38"/>
-        <path id="orbCheck" d="M872 36 l13 13 l24 -27" fill="none" stroke="#fff7ee" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" opacity="0"/>
-      </svg>
-      <div class="orb-file" id="orbFile" role="button" tabindex="0" aria-label="Federated model file. Activate to replay coordination.">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2h8l5 5v15H6z"/><path d="M14 2v5h5"/></svg>
-        <span><b>FEDERATED MODEL</b><small>.ifc</small></span>
-      </div>
-      <div class="orb-count" id="orbCount" aria-hidden="true">0%</div>
-      <div class="orb-chip" data-chip="0"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="7" width="20" height="10" rx="1"/><path d="M8 7v10M16 7v10"/></svg><span>HVAC</span></div>
-      <div class="orb-chip" data-chip="1"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="3"/></svg><span>CHW</span></div>
-      <div class="orb-chip" data-chip="2"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4v9a5 5 0 0 0 5 5h11"/><path d="M4 9h5M15 18v-5"/></svg><span>PLUMB</span></div>
-      <div class="orb-chip" data-chip="3"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v5M5 12a7 7 0 0 1 14 0z"/><path d="M6 17l-1 3M12 18v3M18 17l1 3"/></svg><span>FIRE</span></div>
-      <div class="orb-steps" aria-live="polite">
-        <span data-step="0">Federating models</span><span data-step="1">Clash detection</span><span data-step="2">Resolving</span><span data-step="3">Clash-free</span>
-        <button class="orb-replay" type="button" id="orbRun">↻ Replay</button>
-      </div>
-    </div>
-    <p class="scrolly-hint" id="scrollyHint" aria-hidden="true">Scroll — you resolve the clashes <span>&#8595;</span></p>
-  </div>
-    <div class="scrolly-dots" role="group" aria-label="Ceiling story chapters">
-      <button type="button" data-goto="0" aria-label="Chapter: federate models"></button>
-      <button type="button" data-goto="1" aria-label="Chapter: clash detection"></button>
-      <button type="button" data-goto="2" aria-label="Chapter: resolving"></button>
-      <button type="button" data-goto="3" aria-label="Chapter: clash-free"></button>
-    </div>
-  </div>
-  </div>
-</section>
+  </header>
 
-<section id="work" class="section alt">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <p class="eyebrow">The work — 20 packages</p>
-      <h2>20 Coordinated MEP Packages.</h2>
-      <p class="slogan">Mega-projects don't forgive. Neither do my models.</p>
-      <p class="lede">Clash-resolved, BEP-audited, and submittal-ready — LOD 200–500, ISO 19650.</p>
-      <p class="count-note">20 coordination &amp; PMC packages — 18 showcased here; AMAALA covers two zones.</p>
-    </div>
-    <p class="region-bar">
-      <span class="flag"><img width="28" height="20" loading="lazy" src="./assets/flags/saudi.png" alt="Saudi Arabia flag">KSA · 7</span>
-      <span class="flag"><img width="28" height="20" loading="lazy" src="./assets/flags/egypt.png" alt="Egypt flag">Egypt · 9</span>
-      <span class="flag"><img width="28" height="20" loading="lazy" src="./assets/flags/uae.png" alt="UAE flag">UAE · 2</span>
-      <span class="flag"><img width="28" height="20" loading="lazy" src="./assets/flags/rwanda.png" alt="Rwanda flag">Rwanda · 1</span>
-      <span class="flag"><img width="28" height="20" loading="lazy" src="./assets/flags/usa.png" alt="USA flag">USA · 1 remote</span>
-    </p>
-    <div class="proj-controls">
-      <div class="filters" id="filters" role="group" aria-label="Project filters">
-        <button type="button" data-filter="all" aria-pressed="true">All · 18 cards / 20 packages</button>
-        <button type="button" data-filter="giga" aria-pressed="false">Giga · 4</button>
-        <button type="button" data-filter="industrial" aria-pressed="false">Industrial &amp; Aviation · 7</button>
-        <button type="button" data-filter="commercial" aria-pressed="false">Commercial &amp; Landmarks · 7</button>
-      </div>
-      <div class="archive-tools">
-        <input type="search" id="projSearch" placeholder="Search…" aria-label="Search project, place or scope">
-        <div class="country-filters" id="countryFilters" role="group" aria-label="Filter projects by country">
-          <button type="button" data-country="all" aria-pressed="true">All markets</button>
-          <button type="button" data-country="KSA" aria-pressed="false">KSA · 7</button>
-          <button type="button" data-country="Egypt" aria-pressed="false">Egypt · 9</button>
-          <button type="button" data-country="UAE" aria-pressed="false">UAE · 2</button>
-          <button type="button" data-country="Rwanda" aria-pressed="false">Rwanda · 1</button>
+  <main>
+    
+    <section id="hero" class="hero">
+      <canvas id="heroContours" class="hero-contours" aria-hidden="true"></canvas>
+      <div class="wrap hero-grid">
+        <div>
+          <p class="eyebrow mono">SENIOR MEP BIM COORDINATOR · C# .NET REVIT API 2021–2027</p>
+          <p class="hero-name">OSSAMA FAHMY EMAM</p>
+          <h1 class="hero-title">MEP BIM<br>COORDINATOR<br>&amp; <span class="hero-csharp">C#</span> DEVELOPER.</h1>
+          <p class="hero-sub">
+            Mechanical Power Engineer coordinating clash-free LOD 200–500 MEP systems across five countries — and building C# .NET Revit add-ins and desktop BIM software that automate manual QA/QC.
+          </p>
+          <div class="hero-ctas">
+            <a href="#studio" class="pill-btn primary">Launch 3D Revit Studio ↓</a>
+            <a href="#work" class="pill-btn">Explore the 20 Packages</a>
+            <a href="./assets/Ossama-Fahmy-Emam-CV.pdf" target="_blank" rel="noopener" class="pill-btn">Download CV</a>
+          </div>
+          <div class="hero-proof">
+            <div class="proof-item"><b>20</b><span>MEP Packages</span></div>
+            <div class="proof-item"><b>5</b><span>Countries</span></div>
+            <div class="proof-item"><b>10</b><span>Add-ins &amp; Apps</span></div>
+            <div class="proof-item"><b>200–500</b><span>LOD Range</span></div>
+          </div>
+        </div>
+
+        <div class="portrait-stage" aria-label="Ossama Fahmy Emam interactive 2.5D portrait">
+          <img id="heroPortraitFallback" class="portrait-fallback" src="./assets/portrait.webp" alt="Ossama Fahmy Emam — Senior MEP BIM Coordinator and Developer" />
+          <canvas id="heroPortraitGL" class="portrait-gl" aria-hidden="true"></canvas>
+          <div class="portrait-hud mono">
+            <span>MEP BIM COORDINATOR &amp; DEVELOPER</span>
+            <span>2.5D PORTRAIT</span>
+          </div>
         </div>
       </div>
-    </div>
-    <div class="proj-river" id="projectGrid" aria-label="Projects flowing in two living lanes. Drag sideways to scrub, tap any project for details."></div>
-    <div class="river-meta"><p class="archive-count" id="archiveCount" aria-live="polite"></p><p class="river-hint" aria-hidden="true">Drag sideways · tap a project to open it</p></div>
-    <p class="nda-note">Model views and client registers remain confidential under NDA.</p>
-  </div>
-</section>
+    </section>
 
-<section id="tools" class="section">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <p class="eyebrow">C# .NET · Revit API · Standalone Desktop Software</p>
-      <h2>10 Production Add-ins &amp; BIM Apps.</h2>
-      <p class="lede">From a 21-command multi-version Revit platform (.NET 4.8 / 8 / 10) to standalone OpenCV drawing comparers, ASHRAE duct sizers, and cross-CAD utilities. Filter by type — hover or tap any tool and its live scene follows you.</p>
-    </div>
-    <div class="filters tool-filters" id="toolFilters" role="group" aria-label="Filter Revit add-ins and standalone software">
-      <button type="button" data-tool-filter="all" aria-pressed="true">All · 10</button>
-      <button type="button" data-tool-filter="addin" aria-pressed="false">Revit Add-ins · 8</button>
-      <button type="button" data-tool-filter="software" aria-pressed="false">Standalone Software · 2</button>
-    </div>
-    <div class="tool-index-wrap" id="toolIndexWrap">
-      <div class="tool-preview" id="toolPreview" aria-hidden="true">
-        <div class="tp-stage" id="tpStage"></div>
-        <div class="tp-meta"><span class="tp-kind" id="tpKind"></span><b id="tpName"></b><span class="tp-badge" id="tpBadge"></span></div>
+    
+    <section id="studio" class="section">
+      <div class="wrap">
+        <div class="sec-head">
+          <p class="eyebrow mono">INTERACTIVE LOD 400 MEP WORKSTATION · 10 PRODUCTION TOOLS</p>
+          <h2 data-curtain>Test Every Revit Add-in Live in 3D.</h2>
+          <p>
+            Select any of the 8 C# .NET Revit add-ins or 2 standalone desktop BIM apps on the ribbon below. Orbit, toggle Exploded Plenum / X-Ray / Wireframe, and scrub Before → After to inspect clash resolution, duct sizing, Fischer FCAM supports, and ExternalEvent flow. <span class="sim-note">Browser simulation of each tool’s idea — not a Revit screenshot.</span>
+          </p>
+        </div>
+        <div id="revit3dStudioHost" aria-label="Interactive 3D Autodesk Revit 2027 MEP Studio"></div>
       </div>
-      <div class="tool-index" id="toolGrid" data-tool-count="10" role="list" aria-label="Production Revit add-ins and desktop software. Hover or tap a tool to preview it live; activate to open its simulation."></div>
-    </div>
-    <p class="tool-index-hint">Hover / tap a tool — the live preview follows you. Click to open its simulation.</p>
-  </div>
-</section>
+    </section>
 
+    
+    <section id="work" class="section reel-section">
+      <div class="wrap">
+        <div class="sec-head">
+          <p class="eyebrow mono">GLOBAL DELIVERY · KSA · UAE · EGYPT · RWANDA · USA</p>
+          <h2 data-curtain>18 Project Cards. 20 Packages.</h2>
+          <p>
+            20 MEP coordination &amp; PMC review packages delivered across five markets (AMAALA Zones 3 &amp; 5 grouped on one card; USA commercial BIM delivered remotely). Click any project card for full scope and role.
+          </p>
+        </div>
 
-<section id="map" class="section">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <p class="eyebrow">Global delivery — 5 countries</p>
-      <h2>Coordinated in Cairo. Delivered Across Five Markets.</h2>
-      <p class="slogan">One desk. Five codes. Twenty packages.</p>
-      <p class="lede">20 MEP coordination &amp; PMC review packages coordinated from Cairo for KSA (7), Egypt (9), UAE (2), Rwanda (1) and USA (1). Drag the map to tilt it — open a country to focus its arc.</p>
-    </div>
-    <div class="map-layout reveal">
-      <div class="map-stage" id="mapStage" aria-label="Interactive 3D delivery map. Drag to tilt.">
-        <div class="map-fallback" id="mapFallback">3D map loads in your browser (Three.js) — country packages are listed beside it either way.</div>
-        <span class="map-hint">Drag to tilt · arcs launch from Cairo</span>
-      </div>
-      <div class="map-countries" id="mapCountries" aria-label="Delivery countries"></div>
-    </div>
-  </div>
-</section>
+        <div class="countries-bar" id="countriesBar" aria-label="Delivery countries"></div>
 
+        <div class="filter-bar">
+          <div class="filter-pills" role="group" aria-label="Filter projects by sector">
+            <button type="button" class="filter-btn" data-cat="all" aria-pressed="true">All · 18</button>
+            <button type="button" class="filter-btn" data-cat="giga" aria-pressed="false">Giga-Projects</button>
+            <button type="button" class="filter-btn" data-cat="industrial" aria-pressed="false">Industrial &amp; Aviation</button>
+            <button type="button" class="filter-btn" data-cat="hospitality" aria-pressed="false">Hospitality</button>
+            <button type="button" class="filter-btn" data-cat="commercial" aria-pressed="false">Commercial</button>
+          </div>
+          <label class="proj-search"><span class="sr-only">Search projects</span><input type="search" id="projSearch" placeholder="Search projects…" autocomplete="off"></label>
+          <div class="reel-controls">
+            <span class="reel-counter mono" id="reelCounter">01 / 18</span>
+            <button type="button" class="pill-btn" id="reelPrev" aria-label="Previous projects">←</button>
+            <button type="button" class="pill-btn" id="reelNext" aria-label="Next projects">→</button>
+          </div>
+        </div>
 
-<section id="journey" class="section">
-  <div class="wrap">
-    <div class="split">
-      <div class="sticky reveal">
-        <p class="eyebrow">Track record — career &amp; education</p>
-        <h2>Seven Teams. Larger Scope Every Move.</h2>
-      <p class="slogan">Bigger sites. Tighter tolerances. Higher accountability.</p>
-        <p class="lede">From mechanical design to PMC review on international mega-projects — backed by rule-based C# automation that makes QA/QC repeatable.</p>
-        <div class="career-inspector" id="careerInspector" aria-live="polite">
-          <p class="ci-kicker">Live career inspector</p>
-          <h3 id="ciOrg">Dar Al-Handasah (DAR)</h3>
-          <p class="ci-role" id="ciRole">MEP BIM Coordinator (CTSU / PMC)</p>
-          <p class="ci-when" id="ciWhen">Nov 2026 – Present · PMC consultancy</p>
-          <div class="ci-meter" aria-hidden="true"><span id="ciMeterFill" style="width:100%"></span></div>
-          <p class="ci-scope" id="ciScope">Scope: PMC / CTSU review</p>
-          <p class="ci-focus" id="ciFocus">Multi-discipline MEP coordination, PMC submittal &amp; CRS reviews, clash resolution, ISO 19650 audits, and internal C# Revit API automation across international mega-projects.</p>
-          <div class="ci-projects" id="ciProjects"></div>
-          <div class="ci-tools" aria-label="Core stack"><img src="./assets/icons/revit.png" alt="Revit" loading="lazy"><img src="./assets/icons/navisworks.png" alt="Navisworks" loading="lazy"><img src="./assets/icons/acc.png" alt="ACC" loading="lazy"><img src="./assets/icons/csharp.png" alt="C#" loading="lazy"></div>
+        <div class="reel-viewport" id="reelViewport">
+          <div class="reel-track" id="reelTrack"></div>
         </div>
       </div>
-      <div class="career-tools reveal">
-        <button class="btn small" type="button" id="careerExpandAll">Expand All</button>
-        <button class="btn small" type="button" id="careerCollapseAll">Collapse All</button>
-      </div>
-      <div class="career-tower-wrap reveal" aria-label="Interactive 3D career elevation tower">
-        <div class="tower-head">
-          <span class="tower-kicker">3D Career Elevation</span>
-          <span class="tower-hint">Hover a floor · Click to inspect</span>
+    </section>
+
+    
+    <section id="career" class="section">
+      <div class="wrap">
+        <div class="sec-head">
+          <p class="eyebrow mono">CAREER PROGRESSION · 2022 – PRESENT</p>
+          <h2 data-curtain>Seven Teams. Larger Scope Every Move.</h2>
+          <p>From mechanical design fundamentals to international PMC coordination and custom C# Revit API automation.</p>
         </div>
-        <div class="career-tower" id="careerTower">
-          <button type="button" class="tfloor is-top" data-career-idx="0" style="--lvl:#c2410c;--w:82%"><b>RF</b><span>DAR Al-Handasah</span><em>PMC · 2026–Now</em></button>
-          <button type="button" class="tfloor" data-career-idx="1" style="--lvl:#0f766e;--w:86%"><b>L06</b><span>SIAC Construction</span><em>AMAALA · HSR</em></button>
-          <button type="button" class="tfloor" data-career-idx="2" style="--lvl:#1d5f8a;--w:90%"><b>L05</b><span>CCC</span><em>RUWAIS · Bugesera</em></button>
-          <button type="button" class="tfloor" data-career-idx="3" style="--lvl:#5b4a8a;--w:84%"><b>L04</b><span>Everest Designs</span><em>Tier-IV DC</em></button>
-          <button type="button" class="tfloor" data-career-idx="4" style="--lvl:#1f7a4c;--w:94%"><b>L03</b><span>Cosmos Engineers</span><em>NEOM · SAMI</em></button>
-          <button type="button" class="tfloor" data-career-idx="5" style="--lvl:#b45309;--w:80%"><b>L02</b><span>AXELERATE</span><em>USA · Remote</em></button>
-          <button type="button" class="tfloor" data-career-idx="6" style="--lvl:#a03a5c;--w:92%"><b>L01</b><span>CHC Consultant</span><em>Design · KSA/UAE</em></button>
-          <button type="button" class="tfloor is-fnd" data-career-idx="7" style="--lvl:#173f5f;--w:100%"><b>FND</b><span>Ain Shams Eng.</span><em>B.Sc. 2022</em></button>
+        <div class="career-list" id="careerList"></div>
+      </div>
+    </section>
+
+    
+    <section id="stack" class="section">
+      <div class="wrap">
+        <div class="sec-head">
+          <p class="eyebrow mono">BIM PLATFORMS · C# .NET · ASHRAE · NFPA · ISO 19650</p>
+          <h2 data-curtain>Engineering &amp; Software Stack.</h2>
+          <p>Hover the marquee to smoothly brake the flywheel and inspect the tools, APIs, and international codes powering every deliverable.</p>
+        </div>
+        <div class="marquee-wrap">
+          <div class="marquee-track" id="stackMarquee"></div>
         </div>
       </div>
-      <div class="rows reveal" id="careerRows">
-        <div class="row"><span class="when"><span class="when-date">Nov 2026 – Present</span><span class="when-tag">PMC consultancy</span></span><div>
-          <h3>MEP BIM Coordinator (CTSU / PMC)</h3>
-          <div class="org-head"><img class="org-logo" src="./assets/logos/dar.png" alt="Dar Al-Handasah (DAR) logo" loading="lazy"><div class="org-meta"><span class="org">Dar Al-Handasah (DAR)</span><span class="org-loc">Smart Village, Egypt</span></div></div>
-          <p>Multi-discipline MEP coordination, PMC submittal &amp; CRS reviews, clash resolution, ISO 19650 audits, and internal C# Revit API automation across international mega-projects.</p>
-        </div></div>
-        <div class="row"><span class="when"><span class="when-date">Jun – Nov 2026</span><span class="when-tag">Construction</span></span><div>
-          <h3>BIM Specialist</h3><div class="org-head"><img class="org-logo" src="./assets/logos/siac.jpg" alt="SIAC Construction logo" loading="lazy"><div class="org-meta"><span class="org">SIAC Construction</span></div></div>
-          <p>Shop drawing production, LOD 350–500 coordination, site constructability resolution, and Navisworks clash management for large-scale landmarks.</p>
-        </div></div>
-        <div class="row"><span class="when"><span class="when-date">Jul 2025 – Jun 2026</span><span class="when-tag">International contractor</span></span><div>
-          <h3>BIM Coordinator &amp; Developer</h3><div class="org-head"><img class="org-logo" src="./assets/logos/ccc.jpg" alt="Consolidated Contractors (CCC) logo" loading="lazy"><div class="org-meta"><span class="org">Consolidated Contractors (CCC)</span></div></div>
-          <p>MEP coordination and Revit API tooling for large-scale delivery packages.</p>
-        </div></div>
-        <div class="row"><span class="when"><span class="when-date">Apr – Jul 2025</span><span class="when-tag">Consultancy</span></span><div>
-          <h3>BIM Coordinator &amp; Developer</h3><div class="org-head"><img class="org-logo" src="./assets/logos/everest.jpg" alt="Everest Designs &amp; Consultancies logo" loading="lazy"><div class="org-meta"><span class="org">Everest Designs &amp; Consultancies</span></div></div>
-          <p>Coordination delivery paired with custom automation for repetitive QA/QC work.</p>
-        </div></div>
-        <div class="row"><span class="when"><span class="when-date">2023 – Mar 2025</span><span class="when-tag">Consultancy</span></span><div>
-          <h3>BIM Coordinator — MEP</h3><div class="org-head"><img class="org-logo" src="./assets/logos/cosmos.jpg" alt="Cosmos Engineers &amp; Consultants logo" loading="lazy"><div class="org-meta"><span class="org">Cosmos Engineers &amp; Consultants</span></div></div>
-          <p>Mechanical BIM coordination across commercial and residential programmes.</p>
-        </div></div>
-        <div class="row"><span class="when"><span class="when-date">2024 – Feb 2025</span><span class="when-tag">Remote (USA)</span></span><div>
-          <h3>BIM Developer (Remote, USA)</h3><div class="org-head"><img class="org-logo" src="./assets/logos/axelerate.jpg" alt="AXELERATE Engineering logo" loading="lazy"><div class="org-meta"><span class="org">AXELERATE Engineering</span></div></div>
-          <p>Remote BIM development for USA commercial projects (New York &amp; Washington) — model development delivered remotely for AXELERATE.</p>
-        </div></div>
-        <div class="row"><span class="when"><span class="when-date">2022 – 2023</span><span class="when-tag">Consultancy</span></span><div>
-          <h3>MEP Engineer</h3><div class="org-head"><img class="org-logo" src="./assets/logos/chc.jpg" alt="Crown Home Consultants (CHC) logo" loading="lazy"><div class="org-meta"><span class="org">Crown Home Consultants (CHC)</span></div></div>
-          <p>Mechanical design and coordination fundamentals on live projects.</p>
-        </div></div>
-        <div class="row"><span class="when"><span class="when-date">Class of 2022</span><span class="when-tag">Education</span></span><div>
-          <h3>B.Sc. Mechanical Power Engineering</h3>
-          <div class="org-head"><img class="org-logo" src="./assets/logos/ain-shams.png" alt="Ain Shams University logo" loading="lazy"><div class="org-meta"><span class="org">Ain Shams University</span><span class="org-loc">Faculty of Engineering · Cairo, Egypt</span></div></div>
-          <p>BIM Diploma, Muttaheda Training Center · MEP Diploma, Ain Shams University.</p>
-        </div></div>
+    </section>
+
+    
+    <section id="contact" class="section">
+      <div class="wrap">
+        <div class="contact-box">
+          <div>
+            <p class="eyebrow mono">OPEN TO PMC COORDINATION &amp; REVIT API ARCHITECTURE</p>
+            <h2 data-curtain>Let’s Build Clash-Free Systems.</h2>
+            <p>Direct contact for BIM management, MEP coordination leadership, or custom C# Revit 2021–2027 automation tooling.</p>
+          </div>
+          <div class="contact-actions">
+            <a class="pill-btn primary" href="mailto:ossama.fahmy.emam@gmail.com">Email Ossama</a>
+            <button type="button" class="pill-btn" id="copyEmailBtn">Copy Email</button>
+            <a class="pill-btn" href="https://linkedin.com/in/ossama-emam-306a9613b" target="_blank" rel="noopener">LinkedIn ↗</a>
+            <a class="pill-btn" href="./assets/Ossama-Fahmy-Emam-CV.pdf" target="_blank" rel="noopener">CV PDF ↗</a>
+            <a class="pill-btn" href="./60-seconds.html">60-Second Brief</a>
+          </div>
+        </div>
+        <footer class="site-foot mono">
+          <span>© Ossama Fahmy Emam · v200 · IFC</span>
+          <span>Cairo, Egypt · Revit 2021–2027 · ISO 19650</span>
+        </footer>
+      </div>
+    </section>
+  </main>
+
+  
+  <div class="drawer-backdrop" id="caseDrawer" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Project case study">
+    <div class="drawer-card">
+      <img id="drawerImg" src="" alt="" />
+      <div class="drawer-body">
+        <div class="drawer-top">
+          <div>
+            <span class="proj-region mono" id="drawerRegion"></span>
+            <h3 id="drawerTitle"></h3>
+          </div>
+          <button type="button" class="pill-btn" id="drawerClose">Close ✕</button>
+        </div>
+        <p id="drawerDesc"></p>
+        <p id="drawerRole" style="color:var(--ink);font-weight:600;"></p>
       </div>
     </div>
-
-    <div class="skills-head reveal">
-      <p class="eyebrow">Stack — skills &amp; software</p>
-      <div class="skill-tabs" role="tablist" aria-label="Skill categories">
-        <button type="button" role="tab" data-skill-tab="all" aria-selected="true">All</button>
-        <button type="button" role="tab" data-skill-tab="bim" aria-selected="false">BIM &amp; Coordination</button>
-        <button type="button" role="tab" data-skill-tab="dev" aria-selected="false">Revit API &amp; Dev</button>
-        <button type="button" role="tab" data-skill-tab="codes" aria-selected="false">MEP Codes &amp; Standards</button>
-      </div>
-    </div>
-    <div class="skills reveal" id="skills">
-      <div class="skill-col" data-cat="bim"><h3>Software &amp; BIM Tools</h3><ul>
-        <li><span class="ico-box"><img width="22" height="22" loading="lazy" src="./assets/icons/revit.png" alt=""></span>Autodesk Revit 2021–2027</li><li><span class="ico-box"><img width="22" height="22" loading="lazy" src="./assets/icons/navisworks.png" alt=""></span>Navisworks Manage</li><li><span class="ico-box"><img width="22" height="22" loading="lazy" src="./assets/icons/acc.png" alt=""></span>ACC / BIM 360</li><li><span class="ico-box"><img width="22" height="22" loading="lazy" src="./assets/icons/autocad.png" alt=""></span>AutoCAD</li><li><span class="ico-box"><img width="22" height="22" loading="lazy" src="./assets/icons/civil3d.svg" alt=""></span>Civil 3D</li><li><span class="ico-box"><img width="22" height="22" loading="lazy" src="./assets/icons/hap.svg" alt=""></span>HAP (HVAC Loads)</li><li><span class="ico-box"><img width="22" height="22" loading="lazy" src="./assets/icons/dynamo.png" alt=""></span>Dynamo</li><li><span class="ico-box"><img width="22" height="22" loading="lazy" src="./assets/icons/openxml.svg" alt=""></span>OpenXML / Data Tools</li>
-      </ul></div>
-      <div class="skill-col" data-cat="dev"><h3>Revit API &amp; Software Dev</h3><ul>
-        <li><span class="ico-box"><img width="22" height="22" loading="lazy" src="./assets/icons/csharp.png" alt=""></span>C#</li><li><span class="ico-box"><img width="22" height="22" loading="lazy" src="./assets/icons/dotnet.svg" alt=""></span>.NET Framework 4.8</li><li><span class="ico-box"><img width="22" height="22" loading="lazy" src="./assets/icons/dotnet.svg" alt=""></span>.NET 8 / 10</li><li><span class="ico-box"><img width="22" height="22" loading="lazy" src="./assets/icons/wpf.svg" alt=""></span>WPF Modeless / MVVM</li><li><span class="ico-box"><img width="22" height="22" loading="lazy" src="./assets/icons/api.svg" alt=""></span>ExternalEvent API</li><li><span class="ico-box"><img width="22" height="22" loading="lazy" src="./assets/icons/python.svg" alt=""></span>Python (pyRevit)</li><li><span class="ico-box"><img width="22" height="22" loading="lazy" src="./assets/icons/powershell.png" alt=""></span>PowerShell Automation</li><li><span class="ico-box"><img width="22" height="22" loading="lazy" src="./assets/icons/github.svg" alt=""></span>Git / GitHub</li>
-      </ul></div>
-      <div class="skill-col" data-cat="codes"><h3>Codes, ISO 19650 &amp; PMC</h3><ul>
-        <li><span class="ico-box"><img width="22" height="22" loading="lazy" src="./assets/icons/iso19650.svg" alt=""></span>ISO 19650 / LOIN (BS EN 17412-1)</li><li><span class="ico-box"><img width="22" height="22" loading="lazy" src="./assets/icons/cde.svg" alt=""></span>CDE (WIP / Shared / Published / Archived)</li><li><span class="ico-box"><img width="22" height="22" loading="lazy" src="./assets/icons/bep.svg" alt=""></span>EIR / BEP / MIDP / TIDP</li><li><span class="ico-box"><img width="22" height="22" loading="lazy" src="./assets/icons/ifc.svg" alt=""></span>COBie / IFC (OpenBIM)</li><li><span class="ico-box"><img width="22" height="22" loading="lazy" src="./assets/icons/ashrae.svg" alt=""></span>ASHRAE</li><li><span class="ico-box"><img width="22" height="22" loading="lazy" src="./assets/icons/nfpa.svg" alt=""></span>NFPA 13 / 14 / 20</li><li><span class="ico-box"><img width="22" height="22" loading="lazy" src="./assets/icons/ipc-smacna.svg" alt=""></span>IPC &amp; SMACNA</li><li><span class="ico-box"><img width="22" height="22" loading="lazy" src="./assets/icons/nec-iec.svg" alt=""></span>NEC 392 / IEC 61537 · BWIC &amp; Insulation</li>
-      </ul></div>
-    </div>
   </div>
-</section>
 
-<section id="contact">
-  <canvas id="contactParticles" class="contact-particles" aria-hidden="true"></canvas>
-  <div class="wrap reveal">
-    <p class="eyebrow">Contact</p>
-    <h2>Let's Engineer Models That Hold Up on Site.</h2>
-    <p class="avail">Open to Senior BIM Coordination, BIM Development &amp; Automation opportunities — GCC (KSA / UAE), Europe, USA, and Remote.</p>
-    <div class="hero-actions">
-      <a class="btn primary" href="mailto:ossama.fahmy.emam@gmail.com">Email Me</a><button class="btn" type="button" data-copy-email>Copy Email · ossama.fahmy.emam@gmail.com</button>
-      <a class="btn" data-linkedin href="https://linkedin.com/in/ossama-emam-306a9613b" target="_blank" rel="noopener">LinkedIn ↗</a>
-      <a class="btn" data-cv href="./assets/Ossama-Fahmy-Emam-CV.pdf" target="_blank" rel="noopener">Download CV (PDF)</a>
-      <button class="btn" type="button" data-open-recruiter>60-Second Brief</button><a class="btn" href="./60-seconds.html">Printable 60-Second Page</a>
-    </div>
-  </div>
-</section>
-</main>
-
-<footer class="tblock" aria-label="Engineering Title Block">
-  <div class="wrap">
-    <div class="tb-grid">
-      <div class="tb-cell tb-proj"><small>Project</small><strong>OSSAMA FAHMY EMAM · MEP BIM &amp; AUTOMATION</strong></div>
-      <div class="tb-cell"><small>Drawn By</small><strong>O. F. Emam</strong></div>
-      <div class="tb-cell"><small>Revision</small><strong>v175 · IFC</strong></div>
-      <div class="tb-cell"><small>Discipline</small><strong>MEP · C# Revit API</strong></div>
-      <div class="tb-cell"><small>Standard</small><strong>ISO 19650 · LOD 200–500</strong></div>
-    </div>
-    <p class="tb-copy">© 2026 OSSAMA FAHMY EMAM — ALL RIGHTS RESERVED · <em>Built in the dark. Proven on site.</em></p>
-  </div>
-</footer>
-
-
-<div class="modal-back drawer-back" id="recruiterModal" hidden>
-  <div class="modal recruiter-drawer" role="dialog" aria-modal="true" aria-labelledby="recruiterTitle">
-    <button class="icon-btn close" type="button" data-close aria-label="Close">✕</button>
-    <p class="eyebrow">⚡ 60-Second Recruiter Brief</p>
-    <h2 id="recruiterTitle">Ossama Fahmy Emam</h2>
-    <p><strong>Target roles:</strong> Senior BIM Coordinator · BIM Developer · Automation Specialist</p>
-    <div class="kpi-mini">
-      <div><b>20</b><span>MEP Packages</span></div>
-      <div><b>5</b><span>Countries</span></div>
-      <div><b>~40%</b><span>HSR Template QA/QC Cut</span></div>
-      <div><b>2021–2027</b><span>Revit API</span></div>
-    </div>
-    <p>MEP BIM Coordinator &amp; Developer (mechanical, plumbing, firefighting) with 4+ years across 20 MEP coordination and PMC review packages in KSA, UAE, Egypt, USA, and Rwanda — shown on this page as 18 cards (AMAALA Zones 3 &amp; 5 on one card; USA remote package without a card). Coordinates HVAC, chilled water, plumbing, and firefighting to LOD 200–500 under ASHRAE, NFPA, IPC, SMACNA, and ISO 19650. Builds production C#/.NET Revit add-ins supporting Revit 2021–2027 — modeless WPF, ExternalEvent queues. The −40% figure is the manual QA/QC effort cut on the High-Speed Rail Building template &amp; audit work.</p>
-    <h3>Core tech &amp; codes</h3>
-    <div class="tech-pills">
-      <span>Revit 2021–2027</span><span>Navisworks</span><span>ACC</span><span>C# / .NET</span><span>WPF</span><span>ExternalEvent</span><span>ASHRAE</span><span>NFPA</span><span>IPC</span><span>SMACNA</span><span>ISO 19650</span>
-    </div>
-    <h3>Availability</h3>
-    <p>GCC (KSA / UAE) · Europe · USA · Remote</p>
-    <div class="actions">
-      <a class="btn primary" data-cv href="./assets/Ossama-Fahmy-Emam-CV.pdf" target="_blank" rel="noopener">Download CV</a>
-      <a class="btn" data-linkedin href="https://linkedin.com/in/ossama-emam-306a9613b" target="_blank" rel="noopener">LinkedIn</a>
-      <button class="btn" type="button" data-copy-email>Copy Email</button>
-      <button class="btn" type="button" id="recruiterPrint">Print summary</button><a class="btn" href="./60-seconds.html">Open printable page</a>
-    </div>
-  </div>
-</div>
-
-
-<div class="modal-back" id="detailModal" hidden>
-  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="detailTitle">
-    <button class="icon-btn close" type="button" data-close aria-label="Close">✕</button>
-    <p class="eyebrow" id="detailKicker"></p>
-    <h2 id="detailTitle"></h2>
-    <div id="detailBody"></div>
-  </div>
-</div>
-
-<div class="cmdk-back" id="cmdk" hidden>
-  <div class="cmdk" role="dialog" aria-modal="true" aria-label="Command palette">
-    <input type="search" id="cmdkInput" placeholder="Jump to a project, add-in, theme, or action…" aria-label="Command search">
-    <div class="cmdk-list" id="cmdkList"></div>
-    <div class="cmdk-hint">↑↓ navigate · Enter select · Esc close · Ctrl/⌘ K anywhere</div>
-  </div>
-</div>
-<div class="telemetry-bar" aria-hidden="true">
-  <span>SECTION <b id="telSection">HERO</b></span>
-  <span>SCROLL <b id="telScroll">0%</b></span>
-  <span>EL <b id="telElev">+3.400m</b></span>
-  <span class="spacer"></span>
-  <span><span class="pulse"></span>Open to GCC / Europe / USA / Remote</span>
-  <span>CAIRO <b id="telClock">--:--</b> EET</span>
-</div>
-<div class="toast" id="toast" role="status"></div>
-
-
-<div id="scrollProgress" aria-hidden="true"></div>
-<div id="tourBar" role="status" aria-live="polite">
-  <p><span class="tour-step" id="tourStep"></span><span id="tourText"></span></p>
-  <button type="button" id="tourNext">Next →</button>
-  <button type="button" id="tourStop" class="ghost">✕</button>
-</div>
-<div class="stickybar"><a href="assets/Ossama-Fahmy-Emam-CV.pdf" download>CV</a><a href="mailto:ossama.fahmy.emam@gmail.com">Email</a><a href="https://linkedin.com/in/ossama-emam-306a9613b">LinkedIn</a></div>
-<script src="./atmosphere.js" defer></script>
-<script src="./addins-3d.js" defer></script>
-<script src="./scrolly.js" defer></script>
-<script src="./ceiling.js" defer></script>
-<script src="./orb.js" defer></script>
-<script src="./app.js" defer></script>
-<script src="./showcase.js" defer></script>
+  <script src="./assets/vendor/three.min.js" defer></script>
+  <script src="./data.js" defer></script>
+  <script src="./hero-webgl.js" defer></script>
+  <script src="./revit-studio.js" defer></script>
+  <script src="./main.js" defer></script>
 </body>
 </html>
