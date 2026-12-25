@@ -52,13 +52,16 @@
   </div>
 </div>
 
-<header class="hero" id="top"><div class="hero-copy">
+<header class="hero" id="top">
+<div class="hero-depth-type" aria-hidden="true"><span>MEP</span><span>BIM</span><span>C#</span></div>
+<div class="hero-copy">
 <div class="role rise"><span>Senior BIM Coordinator</span><span class="role-cs"><b>C#</b> BIM Developer <em>&amp; Automation Specialist</em></span></div>
 <h1 class="rise" style="animation-delay:.1s">Ossama <em>Fahmy</em> Emam<span class="dot">.</span></h1>
 <p class="headline rise" style="animation-delay:.22s">I make MEP models buildable.</p>
 <p class="lede hero-scope">Clash-free MEP (HVAC, Plumbing, Firefighting &amp; Electrical) integrated with Architecture, RC Structure &amp; Steel &mdash; <strong>IFC-ready.</strong></p>
 <div class="proof rise" style="animation-delay:.54s"><div class="pstat"><b data-count="20" data-delay="550">20</b><i></i><span>Packages</span></div><div class="pstat"><b data-count="5" data-delay="730">5</b><i></i><span>Countries</span></div><div class="pstat"><b data-count="10" data-delay="910" id="heroToolCount">10</b><i></i><span>Add-ins &amp; Apps</span></div><div class="pstat"><b data-range="200-500" data-delay="1090">200–500</b><i></i><span>LOD Range</span></div></div>
-<div class="cta rise" style="animation-delay:.64s"><button class="btn" type="button" id="briefBtn">60-Second Brief</button><a class="btn ghost" href="#work">See the 20 Packages</a><a class="btn ghost" href="#tools">Explore 10 Tools</a><a class="btn ghost" href="./assets/Ossama-Fahmy-Emam-CV.pdf" download>Download CV</a><button class="btn ghost" type="button" data-copy-email>Copy Email</button><a class="btn ghost" href="#contact">Contact</a><button class="btn ghost" type="button" id="tourBtn">Guided Tour</button></div>
+<div class="cta rise" style="animation-delay:.64s"><button class="btn primary" type="button" id="briefBtn">60-Second Brief</button><a class="btn ghost" href="./assets/Ossama-Fahmy-Emam-CV.pdf" download>Download CV</a><a class="btn ghost" href="#work">20 Packages</a></div>
+<div class="hero-util rise" style="animation-delay:.72s"><button type="button" class="util-link" data-copy-email>Copy Email</button><span aria-hidden="true">·</span><button type="button" class="util-link" id="tourBtn">Guided Tour</button><span aria-hidden="true">·</span><a class="util-link" href="#tools">10 Add-ins &amp; Apps</a></div>
 </div>
 <figure class="portrait rise" style="animation-delay:.3s" aria-label="Ossama Fahmy Emam portrait"><div class="portrait-frame"><img id="heroPortrait" src="./assets/portrait.webp" alt="Ossama Fahmy Emam — Senior MEP BIM Coordinator" width="340" height="425" decoding="async" fetchpriority="high"></div></figure>
 </header>
@@ -66,15 +69,69 @@
 <main id="main">
 <div class="marquee" aria-hidden="true"><div id="mq"></div></div>
 
-<section id="engine" class="section ceiling-showcase">
-  <div class="wrap">
-    <div class="ceiling-head">
-      <p class="eyebrow">The work, in one picture</p>
-      <h2>One ceiling. Four systems.<br><em>Everything in its place.</em></h2>
-      <p>Real systems, real structure: watch them clash — then offset clear, coordinated before they reach site.</p>
+<section id="engine" class="section ceiling-showcase scrolly" data-chapter="0">
+  <div class="scrolly-track" id="scrollyTrack">
+  <div class="scrolly-pin">
+    <div class="scrolly-bg" aria-hidden="true"><i class="bg-ch bg-ch1"></i><i class="bg-ch bg-ch2"></i><i class="bg-ch bg-ch3"></i></div>
+    <div class="scrolly-props" aria-hidden="true">
+      <span class="prop prop-l" data-prop="0">HVAC</span><span class="prop prop-r" data-prop="0">CHW</span>
+      <span class="prop prop-l clash-prop" data-prop="1">&#10005; CLASH</span><span class="prop prop-r clash-prop" data-prop="1">CLASH &#10005;</span>
+      <span class="prop prop-l" data-prop="2">45&deg; OFFSET</span><span class="prop prop-r" data-prop="2">REROUTE &#8599;</span>
+      <span class="prop prop-l ok-prop" data-prop="3">&#10003; CLEAR</span><span class="prop prop-r ok-prop" data-prop="3">IFC-READY</span>
+    </div>
+  <div class="wrap scrolly-wrap">
+    <div class="ceiling-head scrolly-head">
+      <p class="eyebrow">The work, in one picture — scroll to coordinate</p>
+      <div class="chapter-titles" aria-live="polite">
+        <h2 data-title="0">Four models.<br><em>One ceiling.</em></h2>
+        <h2 data-title="1">Then reality hits.<br><em>Clashes.</em></h2>
+        <h2 data-title="2">You scroll.<br><em>Systems reroute.</em></h2>
+        <h2 data-title="3">Clash-free.<br><em>Everything in its place.</em></h2>
+      </div>
+      <div class="chapter-subs"><p class="chapter-sub" data-sub="0">HVAC, chilled water, plumbing and firefighting federate over real structure.</p>
+      <p class="chapter-sub" data-sub="1">Ducts and pipes meet beams. On site, that is rework. In the model, it is a decision.</p>
+      <p class="chapter-sub" data-sub="2">Each system offsets clear of structure — coordinated before it reaches site.</p>
+      <p class="chapter-sub" data-sub="3">Clear routes, checked in the model. Keep scrolling — the packages are next.</p></div>
     </div>
     <figure class="ceiling-stage">
-      <canvas id="ceilingCanvas" aria-label="Realistic 3D MEP ceiling: HVAC, chilled water, plumbing and firefighting first clash with structure, then reroute into clear clash-free routes. Tap to replay."></canvas>
+      <div class="scrolly-hud" id="scrollyHud" aria-live="polite">
+        <span class="hud-pill hud-state" id="hudState">FEDERATED</span>
+      </div>
+      <svg class="scrolly-leaders" viewBox="0 0 980 340" aria-hidden="true">
+        <g class="leader-group" data-leader="0">
+          <path class="leader-line" d="M235 138 L148 80 L34 80"/>
+          <circle class="leader-dot" cx="235" cy="138" r="4"/>
+          <text class="leader-txt" x="34" y="70">ASHRAE SUPPLY DUCT</text>
+          <path class="leader-line" d="M745 168 L830 98 L946 98"/>
+          <circle class="leader-dot" cx="745" cy="168" r="4"/>
+          <text class="leader-txt" x="946" y="88" text-anchor="end">CHW RISER FEED</text>
+        </g>
+        <g class="leader-group leader-clash" data-leader="1">
+          <path class="leader-line" d="M440 152 L352 72 L150 72"/>
+          <circle class="leader-dot" cx="440" cy="152" r="5"/>
+          <text class="leader-txt" x="150" y="62">✕ HARD CLASH · BEAM ZONE</text>
+          <path class="leader-line" d="M615 198 L708 268 L946 268"/>
+          <circle class="leader-dot" cx="615" cy="198" r="5"/>
+          <text class="leader-txt" x="946" y="258" text-anchor="end">STRUCTURE INTERFERENCE</text>
+        </g>
+        <g class="leader-group leader-resolve" data-leader="2">
+          <path class="leader-line" d="M475 130 L380 68 L138 68"/>
+          <circle class="leader-dot" cx="475" cy="130" r="4.5"/>
+          <text class="leader-txt" x="138" y="58">C# AUTO-OFFSET</text>
+          <path class="leader-line" d="M665 182 L765 256 L946 256"/>
+          <circle class="leader-dot" cx="665" cy="182" r="4.5"/>
+          <text class="leader-txt" x="946" y="246" text-anchor="end">INSULATION CLEAR</text>
+        </g>
+        <g class="leader-group leader-ok" data-leader="3">
+          <path class="leader-line" d="M310 142 L215 74 L34 74"/>
+          <circle class="leader-dot" cx="310" cy="142" r="4.5"/>
+          <text class="leader-txt" x="34" y="64">✓ CLASH-FREE · ISO 19650</text>
+          <path class="leader-line" d="M720 156 L810 88 L946 88"/>
+          <circle class="leader-dot" cx="720" cy="156" r="4.5"/>
+          <text class="leader-txt" x="946" y="78" text-anchor="end">IFC-READY SIGN-OFF</text>
+        </g>
+      </svg>
+      <canvas id="ceilingCanvas" aria-label="Realistic 3D MEP ceiling: HVAC, chilled water, plumbing and firefighting first clash with structure, then reroute into clear clash-free routes. Scroll to resolve the clashes; tap to replay from the start."></canvas>
       <figcaption><span class="sys hvac">HVAC</span><span class="sys chw">Chilled Water</span><span class="sys plumb">Plumbing</span><span class="sys fire">Firefighting</span><strong>Clash-free · IFC-ready</strong></figcaption>
     </figure>
     <div class="orb-rail" id="orbRail" aria-label="Coordination progress: the orb narrates the ceiling scene above">
@@ -110,6 +167,15 @@
         <button class="orb-replay" type="button" id="orbRun">↻ Replay</button>
       </div>
     </div>
+    <p class="scrolly-hint" id="scrollyHint" aria-hidden="true">Scroll — you resolve the clashes <span>&#8595;</span></p>
+  </div>
+    <div class="scrolly-dots" role="group" aria-label="Ceiling story chapters">
+      <button type="button" data-goto="0" aria-label="Chapter: federate models"></button>
+      <button type="button" data-goto="1" aria-label="Chapter: clash detection"></button>
+      <button type="button" data-goto="2" aria-label="Chapter: resolving"></button>
+      <button type="button" data-goto="3" aria-label="Chapter: clash-free"></button>
+    </div>
+  </div>
   </div>
 </section>
 
@@ -158,15 +224,21 @@
     <div class="sec-head reveal">
       <p class="eyebrow">C# .NET · Revit API · Standalone Desktop Software</p>
       <h2>10 Production Add-ins &amp; BIM Apps.</h2>
-      <p class="lede">From a 21-command multi-version Revit platform (.NET 4.8 / 8 / 10) to standalone OpenCV drawing comparers, ASHRAE duct sizers, and cross-CAD utilities. Filter by type or flip any card for architecture.</p>
+      <p class="lede">From a 21-command multi-version Revit platform (.NET 4.8 / 8 / 10) to standalone OpenCV drawing comparers, ASHRAE duct sizers, and cross-CAD utilities. Filter by type — hover or tap any tool and its live scene follows you.</p>
     </div>
     <div class="filters tool-filters" id="toolFilters" role="group" aria-label="Filter Revit add-ins and standalone software">
       <button type="button" data-tool-filter="all" aria-pressed="true">All · 10</button>
       <button type="button" data-tool-filter="addin" aria-pressed="false">Revit Add-ins · 8</button>
       <button type="button" data-tool-filter="software" aria-pressed="false">Standalone Software · 2</button>
     </div>
-    <div class="tool-spotlight" id="toolSpotlight" aria-label="Flagship BIM Platforms"></div>
-    <div class="grid-tools" id="toolGrid" data-tool-count="8" aria-label="Production Revit add-ins and desktop software"></div>
+    <div class="tool-index-wrap" id="toolIndexWrap">
+      <div class="tool-preview" id="toolPreview" aria-hidden="true">
+        <div class="tp-stage" id="tpStage"></div>
+        <div class="tp-meta"><span class="tp-kind" id="tpKind"></span><b id="tpName"></b><span class="tp-badge" id="tpBadge"></span></div>
+      </div>
+      <div class="tool-index" id="toolGrid" data-tool-count="10" role="list" aria-label="Production Revit add-ins and desktop software. Hover or tap a tool to preview it live; activate to open its simulation."></div>
+    </div>
+    <p class="tool-index-hint">Hover / tap a tool — the live preview follows you. Click to open its simulation.</p>
   </div>
 </section>
 
@@ -292,10 +364,10 @@
 </section>
 
 <section id="contact">
+  <canvas id="contactParticles" class="contact-particles" aria-hidden="true"></canvas>
   <div class="wrap reveal">
     <p class="eyebrow">Contact</p>
     <h2>Let's Engineer Models That Hold Up on Site.</h2>
-      <p class="gotham-motto">&ldquo;Every skyline needs a silent guardian. I guard the models &mdash; clash by clash.&rdquo;</p>
     <p class="avail">Open to Senior BIM Coordination, BIM Development &amp; Automation opportunities — GCC (KSA / UAE), Europe, USA, and Remote.</p>
     <div class="hero-actions">
       <a class="btn primary" href="mailto:ossama.fahmy.emam@gmail.com">Email Me</a><button class="btn" type="button" data-copy-email>Copy Email · ossama.fahmy.emam@gmail.com</button>
@@ -312,7 +384,7 @@
     <div class="tb-grid">
       <div class="tb-cell tb-proj"><small>Project</small><strong>OSSAMA FAHMY EMAM · MEP BIM &amp; AUTOMATION</strong></div>
       <div class="tb-cell"><small>Drawn By</small><strong>O. F. Emam</strong></div>
-      <div class="tb-cell"><small>Revision</small><strong>v172 · IFC</strong></div>
+      <div class="tb-cell"><small>Revision</small><strong>v175 · IFC</strong></div>
       <div class="tb-cell"><small>Discipline</small><strong>MEP · C# Revit API</strong></div>
       <div class="tb-cell"><small>Standard</small><strong>ISO 19650 · LOD 200–500</strong></div>
     </div>
@@ -384,8 +456,9 @@
   <button type="button" id="tourStop" class="ghost">✕</button>
 </div>
 <div class="stickybar"><a href="assets/Ossama-Fahmy-Emam-CV.pdf" download>CV</a><a href="mailto:ossama.fahmy.emam@gmail.com">Email</a><a href="https://linkedin.com/in/ossama-emam-306a9613b">LinkedIn</a></div>
-<script src="./gotham-bim-live.js" defer></script>
+<script src="./atmosphere.js" defer></script>
 <script src="./addins-3d.js" defer></script>
+<script src="./scrolly.js" defer></script>
 <script src="./ceiling.js" defer></script>
 <script src="./orb.js" defer></script>
 <script src="./app.js" defer></script>
